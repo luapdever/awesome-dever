@@ -2,9 +2,9 @@ import Head from "next/head";
 import { useRouter } from "next/router";
 import { localizedPath } from "../../lib/localeUrl.mjs";
 
-const SITE_NAME = "Paul Mèdédji ZANNOU — Luap Dever";
+const SITE_NAME = "Paul Mèdédji ZANNOU | Luap Dever";
 const DEFAULT_DESCRIPTION =
-  "Paul Mèdédji ZANNOU (Luap Dever) — ingénieur logiciel full-stack à Cotonou : web, mobile, temps réel et DevOps. Backend distribué (NestJS, Node.js, PostgreSQL), interfaces réactives (Vue.js, Flutter), paiements, streaming vidéo et écosystèmes WordPress d'entreprise.";
+  "Paul Mèdédji ZANNOU (Luap Dever), ingénieur logiciel full-stack à Cotonou : web, mobile, temps réel et DevOps. Backend distribué (NestJS, Node.js, PostgreSQL), interfaces réactives (Vue.js, Flutter), paiements, streaming vidéo et écosystèmes WordPress d'entreprise.";
 const TWITTER = "@SmithZannou";
 
 // Origine canonique (sans slash final) — source unique : appUrl (next.config).

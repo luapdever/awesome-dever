@@ -55,6 +55,7 @@ function AppDetail({ app }) {
         {p.team && <div className={styles.metaItem}><span>{t.lblTeam}</span><b>{p.team}</b></div>}
         {p.collaboraters && <div className={styles.metaItem}><span>{t.lblCollab || "Collaborateurs"}</span><b>{p.collaboraters}</b></div>}
         {p.year && <div className={styles.metaItem}><span>{t.lblYear}</span><b>{p.year}</b></div>}
+        {p.support && <div className={styles.metaItem}><span>{t.lblSupport}</span><b>{tx(p.support, lang)}</b></div>}
       </div>
 
       {p.features?.length > 0 && (

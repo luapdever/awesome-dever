@@ -14,14 +14,20 @@ import Bot from "../components/specific/portfolio/wndows/Bot";
 import { appWindow } from "../components/specific/portfolio/wndows/AppWindow";
 import { L } from "./i18n";
 import { IMPACT } from "./impact";
+import { SUPPORT } from "./maintenance";
+import { celtiisProjects } from "./celtiis";
 
 const MTN_LOGO = "https://my.mtn.bj/wp-content/themes/kamgoko/mtn-logo-nav-new.svg";
+const favicon = (url) => `https://www.google.com/s2/favicons?sz=64&domain=${new URL(url).hostname}`;
+const CELTIIS_LOGO = favicon("https://www.celtiis.bj/");
 const KAMGOKO = "KAMGOKO Technologies";
 const STUDIO = "Fidèle SODOGA · Fresnel AGLOSSI";
 
 /* Company / theme folders (iOS-style groups). Apps carrying `group` are folded here. */
 export const groupsMeta = {
   Apps: { name: "Apps", icon: "/icons/ph/squares-four__ffffff.svg", bg: "#1a1033" },
+  FranceAssist: { name: "France Assist", icon: favicon("https://france-assist.fr/"), bg: "#FFFFFF" },
+  SBIN: { name: "SBIN", icon: CELTIIS_LOGO, bg: "#FFFFFF" },
   MTN: { name: "MTN", icon: MTN_LOGO, bg: "#FFFFFF" },
   Trainings: { name: "Trainings", icon: "/icons/ph/graduation-cap__ffffff.svg", bg: "#0e0730" },
 };
@@ -39,7 +45,7 @@ export const performances = [
       category: L("System · Experience", "Système · Expérience"),
       status: "Live",
       role: L("Full-Stack Software Engineer", "Ingénieur logiciel full-stack"),
-      year: "2020 — Present",
+      year: "2020 – Present",
       stack: ["React JS"],
       features: [L("5+ years of experience", "Plus de 5 ans d'expérience"), L("Interactive timeline", "Frise interactive"), "Data source: experiences.js"],
       more: L("5+ years of professional experience rendered as a live, data-driven timeline.", "Plus de 5 ans d'expérience professionnelle sous forme de frise dynamique."),
@@ -71,16 +77,16 @@ export const performances = [
     properties: {
       category: L("System · AI assistant", "Système · Assistant IA"),
       status: "Live",
-      role: L("Full-stack & AI integration — self-hosted", "Full-stack & intégration IA — auto-hébergé"),
+      role: L("Full-stack & AI integration, self-hosted", "Full-stack & intégration IA, auto-hébergé"),
       year: "Today",
       stack: ["NestJS", "SSE streaming", "Docker Compose", "Nginx", "Multi-LLM failover", "ALTCHA"],
       features: [
         L("Answers about Paul, streaming replies (SSE)", "Répond à propos de Paul, réponses en streaming (SSE)"),
-        L("Self-hosted on a VPS — Docker Compose + Nginx", "Auto-hébergé sur un VPS — Docker Compose + Nginx"),
+        L("Self-hosted on a VPS (Docker Compose + Nginx)", "Auto-hébergé sur un VPS (Docker Compose + Nginx)"),
         L("Multi-provider LLM failover + per-IP rate-limit", "Failover multi-fournisseurs LLM + rate-limit par IP"),
         L("ALTCHA anti-bot; context-stuffed, RAG-ready", "Anti-bot ALTCHA ; context-stuffing, prêt pour le RAG"),
       ],
-      more: L("A chat assistant grounded in Paul's real data (CV, projects, skills) — built and operated end to end: a NestJS backend self-hosted on a VPS (Docker Compose, Nginx), streaming (SSE) from an OpenAI-compatible LLM with automatic failover across providers, per-IP rate-limiting and an open-source anti-bot captcha (ALTCHA). Swappable engine, RAG-ready.", "Un assistant de chat nourri des vraies données de Paul (CV, projets, compétences) — conçu et opéré de bout en bout : un backend NestJS auto-hébergé sur un VPS (Docker Compose, Nginx), streaming (SSE) depuis un LLM compatible OpenAI avec failover automatique entre fournisseurs, rate-limit par IP et un captcha anti-bot open-source (ALTCHA). Moteur interchangeable, prêt pour le RAG."),
+      more: L("A chat assistant grounded in Paul's real data (CV, projects, skills), built and operated end to end: a NestJS backend self-hosted on a VPS (Docker Compose, Nginx), streaming (SSE) from an OpenAI-compatible LLM with automatic failover across providers, per-IP rate-limiting and an open-source anti-bot captcha (ALTCHA). Swappable engine, RAG-ready.", "Un assistant de chat nourri des vraies données de Paul (CV, projets, compétences), conçu et opéré de bout en bout : un backend NestJS auto-hébergé sur un VPS (Docker Compose, Nginx), streaming (SSE) depuis un LLM compatible OpenAI avec failover automatique entre fournisseurs, rate-limit par IP et un captcha anti-bot open-source (ALTCHA). Moteur interchangeable, prêt pour le RAG."),
     },
   },
   {
@@ -93,10 +99,10 @@ export const performances = [
     properties: {
       category: L("System · Confidential", "Système · Confidentiel"),
       status: "Enterprise",
-      year: "2022 — 2026",
+      year: "2022 – 2026",
       stack: ["React JS"],
       features: [L("Private & enterprise projects", "Projets privés & entreprise"), L("Described with permission", "Décrits avec autorisation")],
-      more: L("Private & enterprise engagements — companies disclosed, project details under NDA.", "Prestations privées & entreprise — entreprises communiquées, détails des projets sous NDA."),
+      more: L("Private & enterprise engagements: companies disclosed, project details under NDA.", "Prestations privées & entreprise : entreprises communiquées, détails des projets sous NDA."),
     },
   },
   {
@@ -114,10 +120,10 @@ export const performances = [
       category: L("System ·resume", "Système · CV"),
       status: "Live",
       role: L("Full-Stack Software Engineer", "Ingénieur logiciel full-stack"),
-      year: "2020 — Present",
+      year: "2020 – Present",
       stack: ["HTML", "CSS", "JavaScript"],
       features: [L("FR / EN + 4 profiles", "FR / EN + 4 profils"), L("One-click PDF export", "Export PDF en un clic"), L("Always fullscreen", "Toujours en plein écran")],
-      more: L("My interactive resume — bilingual, with Full-Stack / Frontend / Backend / DevOps variants and PDF export.", "Mon CV interactif — bilingue, avec les variantes Full-Stack / Frontend / Backend / DevOps et export PDF."),
+      more: L("My interactive resume: bilingual, with Full-Stack / Frontend / Backend / DevOps variants and PDF export.", "Mon CV interactif : bilingue, avec les variantes Full-Stack / Frontend / Backend / DevOps et export PDF."),
     },
   },
 
@@ -127,6 +133,7 @@ export const performances = [
     icon: "https://emiliacross.com/assets/images/app-logo-rounded.png",
     bg: "#00000000",
     label: "Emilia Cross",
+    group: "FranceAssist",
     isLink: true,
     embed: false,
     url: "https://emiliacross.com/",
@@ -138,7 +145,7 @@ export const performances = [
       client: "France Assist",
       team: "France Assist",
       collaboraters: "Clavers (design) · Fresnel Aglossi (front back-office)",
-      year: "2024 — 2025",
+      year: "2024 – 2026",
       impact: IMPACT.emilia,
       article: "/blog/emilia-cross-visio-facturee-a-la-minute",
       stack: ["Flutter", "Vue.js", "NestJS", "TypeScript", "PostgreSQL", "Socket.io", "Agora RTC", "Stripe", "Firebase", "Docker"],
@@ -148,13 +155,91 @@ export const performances = [
         L("Agora live video + dedicated WebSocket signaling", "Vidéo live Agora + signalisation WebSocket dédiée"),
         L("KYC (Stripe Identity), fine-grained RBAC and 2FA", "KYC (Stripe Identity), RBAC granulaire et 2FA"),
         L("Referral program with native & PWA deep links", "Système de parrainage avec deep links (natif & PWA)"),
-        L("Admin BI dashboard (Vue.js) — KPIs via single-query SQL aggregates", "Back-office BI (Vue.js) — KPIs via agrégats SQL en un seul query"),
+        L("Admin BI dashboard (Vue.js): KPIs via single-query SQL aggregates", "Back-office BI (Vue.js) : KPIs via agrégats SQL en un seul query"),
       ],
       createdAt: "January 2024",
       addedAt: "Today",
       more: L(
-        "A dating app (Flutter mobile + PWA) where connections are made over live video billed per minute: Agora video, credit system, KYC verification (Stripe Identity), Stripe payments & payouts, partner discovery and real-time messaging. Multi-service NestJS backend with a dedicated WebSocket server, RBAC, 2FA and monitoring. It also ships a referral program (native & PWA deep links) and a Vue.js BI back-office: each influencer's KPIs — referrals, 30/7-day signups, active accounts, verified KYC, blocked/banned — are computed in a single SQL aggregate query, exposed through permission-gated, privacy-safe endpoints (no sensitive data ever leaves the API).",
-        "Une application de rencontre (Flutter mobile + PWA) où la relation se noue en visio facturée à la minute : vidéo Agora, système de crédits, vérification d'identité (Stripe Identity/KYC), paiements & reversements (payouts) Stripe, découverte de partenaires et messagerie temps réel. Backend NestJS multi-services avec serveur WebSocket dédié, RBAC, 2FA et supervision. Elle embarque aussi un système de parrainage (deep links natif & PWA) et un back-office BI en Vue.js : les KPIs de chaque influenceur — filleuls, inscriptions 30/7 jours, comptes actifs, KYC vérifiés, bloqués/bannis — sont calculés en un seul query d'agrégats SQL, exposés via des endpoints gatés par permission et à projection sûre (aucune donnée sensible ne sort de l'API)."
+        "A dating app (Flutter mobile + PWA) where connections are made over live video billed per minute: Agora video, credit system, KYC verification (Stripe Identity), Stripe payments & payouts, partner discovery and real-time messaging. Multi-service NestJS backend with a dedicated WebSocket server, RBAC, 2FA and monitoring. It also ships a referral program (native & PWA deep links) and a Vue.js BI back-office: each influencer's KPIs (referrals, 30/7-day signups, active accounts, verified KYC, blocked/banned) are computed in a single SQL aggregate query, exposed through permission-gated, privacy-safe endpoints (no sensitive data ever leaves the API).",
+        "Une application de rencontre (Flutter mobile + PWA) où la relation se noue en visio facturée à la minute : vidéo Agora, système de crédits, vérification d'identité (Stripe Identity/KYC), paiements & reversements (payouts) Stripe, découverte de partenaires et messagerie temps réel. Backend NestJS multi-services avec serveur WebSocket dédié, RBAC, 2FA et supervision. Elle embarque aussi un système de parrainage (deep links natif & PWA) et un back-office BI en Vue.js : les KPIs de chaque influenceur (filleuls, inscriptions 30/7 jours, comptes actifs, KYC vérifiés, bloqués/bannis) sont calculés en un seul query d'agrégats SQL, exposés via des endpoints gatés par permission et à projection sûre (aucune donnée sensible ne sort de l'API)."
+      ),
+    },
+  },
+  {
+    id: "anafra",
+    icon: favicon("https://anafra-usa.com/"),
+    label: "ANAFRA",
+    bg: "#FFFFFF",
+    group: "FranceAssist",
+    isLink: true,
+    embed: false,
+    url: "https://anafra-usa.com/",
+    get content() { return appWindow(this); },
+    properties: {
+      category: L("LegalTech · U.S. company formation", "LegalTech · Création de sociétés aux États-Unis"),
+      status: "Live",
+      role: L("Architect & full-stack / DevOps developer", "Architecte & développeur full-stack / DevOps"),
+      client: "France Assist",
+      year: "2026",
+      stack: ["NestJS", "Next.js", "TypeScript", "Prisma", "PostgreSQL", "NATS", "Redis", "Stripe", "Docker", "Traefik", "Prometheus", "Grafana", "Loki", "GitLab CI"],
+      features: [
+        L("Guided LLC / C-Corp formation: questionnaire, state, KYC, filing, EIN", "Création LLC / C-Corp guidée : questionnaire, État, KYC, dépôt, EIN"),
+        L("NestJS microservices over NATS (auth, formation, payments, notifications)", "Microservices NestJS reliés par NATS (auth, formation, paiements, notifications)"),
+        L("Subscriptions and recurring billing with Stripe", "Abonnements et facturation récurrente avec Stripe"),
+        L("Next.js client space and back office", "Espace client et back-office Next.js"),
+        L("Encrypted backups, SOPS secrets, Prometheus/Grafana/Loki monitoring", "Sauvegardes chiffrées, secrets SOPS, supervision Prometheus/Grafana/Loki"),
+      ],
+      more: L(
+        "Platform for international founders who form and run a U.S. company from abroad. Designed, built and deployed single-handedly.",
+        "Plateforme pour les entrepreneurs internationaux qui créent et gèrent une société américaine depuis l'étranger. Conçue, développée et déployée seul."
+      ),
+    },
+  },
+  {
+    id: "anaya",
+    icon: favicon("https://anayaliveagency.com/"),
+    label: "Anaya Live Agency",
+    bg: "#FFFFFF",
+    group: "FranceAssist",
+    isLink: true,
+    embed: false,
+    url: "https://anayaliveagency.com/",
+    get content() { return appWindow(this); },
+    properties: {
+      category: L("Agency website · TikTok LIVE", "Site d'agence · TikTok LIVE"),
+      status: "Live",
+      role: L("Full-stack developer", "Développeur full-stack"),
+      client: "France Assist",
+      year: "2026",
+      stack: ["Node.js", "Express", "Zod", "HubSpot API", "Docker", "Nginx", "GitLab CI"],
+      features: [
+        L("Bilingual FR/EN website", "Site bilingue FR/EN"),
+        L("Application form generated from the HubSpot schema", "Formulaire de candidature généré depuis le schéma HubSpot"),
+        L("Zod validation, per-IP de-duplication and rate limiting", "Validation Zod, anti-doublon par IP et limitation de débit"),
+      ],
+      more: L(
+        "Website of an agency that coaches TikTok LIVE creators, with its \"Join the agency\" application flow.",
+        "Site d'une agence qui accompagne les créateurs TikTok LIVE, avec son parcours de candidature « Rejoindre l'agence »."
+      ),
+    },
+  },
+  {
+    id: "franceassist",
+    icon: favicon("https://france-assist.fr/"),
+    label: "France Assist",
+    bg: "#FFFFFF",
+    group: "FranceAssist",
+    isLink: true,
+    embed: false,
+    url: "https://france-assist.fr/",
+    get content() { return appWindow(this); },
+    properties: {
+      category: L("Client · Company website", "Client · Site de l'entreprise"),
+      status: "Live",
+      client: "France Assist LLC",
+      more: L(
+        "Website of France Assist, the client behind Emilia Cross, ANAFRA and Anaya Live Agency.",
+        "Site de France Assist, le client pour qui j'ai réalisé Emilia Cross, ANAFRA et Anaya Live Agency."
       ),
     },
   },
@@ -169,7 +254,7 @@ export const performances = [
     embed: false, // outil interne : pas d'URL publique → carte AppDetail (pas d'iframe)
     get content() { return appWindow(this); },
     properties: {
-      category: L("Desktop · Electron — internal broadcast", "Desktop · Electron — diffusion interne"),
+      category: L("Desktop · Electron · internal broadcast", "Desktop · Electron · diffusion interne"),
       status: "Enterprise",
       role: L("Desktop Developer (Electron)", "Développeur desktop (Electron)"),
       client: "Confidential (NDA)",
@@ -184,8 +269,8 @@ export const performances = [
         L("Defer/snooze persisted in local SQLite; packaged via electron-builder", "Report/rappel persistés en SQLite local ; packagé via electron-builder"),
       ],
       more: L(
-        "A cross-platform Electron desktop app that broadcasts scheduled internal messages onto employee workstations. Internal tool — no public URL.",
-        "Une application desktop multiplateforme (Electron) qui diffuse des messages internes programmés sur les postes des employés. Outil interne — pas d'URL publique."
+        "A cross-platform Electron desktop app that broadcasts scheduled internal messages onto employee workstations. Internal tool, no public URL.",
+        "Une application desktop multiplateforme (Electron) qui diffuse des messages internes programmés sur les postes des employés. Outil interne, pas d'URL publique."
       ),
     },
   },
@@ -203,12 +288,12 @@ export const performances = [
       category: L("Personal · Blog", "Personnel · Blog"),
       status: "Live",
       role: L("Full-Stack Developer", "Développeur full-stack"),
-      year: "2021 — Present",
+      year: "2021 – Present",
       stack: ["Next.js", "React", "SSG"],
       features: [L("Bilingual articles (FR/EN)", "Articles bilingues (FR/EN)"), L("Search, RSS & listen mode", "Recherche, RSS & mode écoute")],
       createdAt: "December 15, 2021",
       addedAt: "October 20, 2022",
-      more: L("Where I share my work, experiments and news — now built into this portfolio.", "Où je partage mon travail, mes expériences et mes actus — désormais intégré à ce portfolio."),
+      more: L("Where I share my work, experiments and news, now built into this portfolio.", "Où je partage mon travail, mes expériences et mes actus, désormais intégré à ce portfolio."),
     },
   },
   {
@@ -254,12 +339,35 @@ export const performances = [
       category: L("Mobile · Store", "Mobile · Store"),
       status: "Live",
       role: L("Mobile Developer", "Développeur mobile"),
-      year: "2024 — 2025",
+      year: "2024 – 2025",
       stack: ["Flutter", "Dart", "NestJS"],
       features: ["Emilia Cross · InvoicePay", L("Flutter apps", "Applis Flutter")],
       more: L("My mobile projects built with Flutter.", "Mes projets mobiles réalisés avec Flutter."),
     },
   },
+
+  ...celtiisProjects.map((project) => ({
+    id: project.id,
+    icon: favicon(project.link.url),
+    label: project.name,
+    bg: "#FFFFFF",
+    group: "SBIN",
+    isLink: true,
+    embed: false,
+    url: project.link.url,
+    get content() { return appWindow(this); },
+    properties: {
+      category: project.tag,
+      status: "Live",
+      client: project.client,
+      team: KAMGOKO,
+      year: project.year,
+      more: L(
+        `${project.name} website, delivered via KAMGOKO. Architecture and details of my role are covered by an NDA.`,
+        `Site ${project.name}, réalisé via KAMGOKO. L’architecture et les détails de mon rôle sont couverts par un NDA.`
+      ),
+    },
+  })),
 
   /* ============ MTN group (company folder) ============ */
   {
@@ -282,7 +390,7 @@ export const performances = [
       stack: ["Vue.js", "Bootstrap", "Node.js"],
       features: [L("Single sign-on portal", "Portail d'authentification unique"), L("Secure authentication", "Authentification sécurisée")],
       impact: IMPACT.mtnSSO,
-      more: L("Y'ello Connect — MTN Bénin's authentication portal.", "Y'ello Connect — le portail d'authentification de MTN Bénin."),
+      more: L("Y'ello Connect: MTN Bénin's authentication portal.", "Y'ello Connect : le portail d'authentification de MTN Bénin."),
     },
   },
   {
@@ -305,7 +413,7 @@ export const performances = [
       stack: ["Vue.js", "WordPress", "Bootstrap", "Node.js"],
       features: [L("Plans, purchases & account", "Forfaits, achats & compte"), L("RESTful API integration", "Intégration d'APIs RESTful"), L("Advanced state management", "Gestion d'état avancée")],
       impact: IMPACT.mtnAudience,
-      more: L("MyMTN Web — all of MTN in a single self-service application.", "MyMTN Web — tout MTN dans une seule application self-service."),
+      more: L("MyMTN Web: all of MTN in a single self-service application.", "MyMTN Web : tout MTN dans une seule application self-service."),
     },
   },
   {
@@ -328,7 +436,7 @@ export const performances = [
       stack: ["HTML", "CSS", "JS", "Nginx"],
       features: [L("Zero-balance landing", "Landing solde épuisé"), L("Plan/data activation", "Activation forfait/data")],
       impact: IMPACT.mtnRouter,
-      more: L("MonRouteur — activation landing shown when an MTN router runs out of plan or data.", "MonRouteur — page d'activation affichée quand un routeur MTN n'a plus de forfait ou de data."),
+      more: L("MonRouteur: activation landing shown when an MTN router runs out of plan or data.", "MonRouteur : page d'activation affichée quand un routeur MTN n'a plus de forfait ou de data."),
     },
   },
   {
@@ -388,15 +496,39 @@ export const performances = [
     get content() { return appWindow(this); },
     properties: {
       category: L("Telecom · Corporate", "Télécom · Corporate"),
-      status: "Live",
+      status: "Ended",
       role: L("WordPress Developer", "Développeur WordPress"),
       client: "MTN Bénin · via KAMGOKO",
       team: KAMGOKO,
-      year: "2022 — 2025",
+      year: "2022",
+      support: SUPPORT.mtnCorporate,
       stack: ["WordPress", "PHP", "SASS"],
       features: [L("Custom theme & plugins", "Thème & plugins sur mesure"), L("Performance & SEO", "Performance & SEO")],
       impact: IMPACT.mtnAudience,
-      more: L("Corporate website of MTN Bénin — custom WordPress theme and plugins.", "Site corporate de MTN Bénin — thème et plugins WordPress sur mesure."),
+      more: L("Corporate website of MTN Bénin: custom WordPress theme and plugins.", "Site corporate de MTN Bénin : thème et plugins WordPress sur mesure."),
+    },
+  },
+  {
+    id: "mtnfournisseurs",
+    icon: MTN_LOGO,
+    label: "MTN Fournisseurs",
+    bg: "#FFFFFF",
+    group: "MTN",
+    isLink: true,
+    embed: false,
+    url: "https://mtn.bj/fournisseurs/",
+    get content() { return appWindow(this); },
+    properties: {
+      category: L("Telecom · Supplier portal", "Télécom · Portail fournisseurs"),
+      status: "Ended",
+      role: L("Frontend Developer", "Développeur frontend"),
+      client: "MTN Bénin · via KAMGOKO",
+      team: KAMGOKO,
+      year: "2022",
+      support: SUPPORT.mtnSuppliers,
+      stack: ["Vue.js"],
+      features: [L("Supplier registration", "Enregistrement des fournisseurs")],
+      more: L("MTN Bénin's supplier registration portal.", "Le portail d'enregistrement des fournisseurs de MTN Bénin."),
     },
   },
   {
@@ -415,10 +547,10 @@ export const performances = [
       role: L("WordPress Developer", "Développeur WordPress"),
       client: "MTN Congo",
       team: KAMGOKO,
-      year: "2022 — 2025",
+      year: "2022 – 2025",
       stack: ["WordPress", "PHP", "SASS"],
       features: [L("Custom theme & plugins", "Thème & plugins sur mesure"), L("Multilingual content", "Contenu multilingue")],
-      more: L("Corporate website of MTN Congo — custom WordPress theme and plugins.", "Site corporate de MTN Congo — thème et plugins WordPress sur mesure."),
+      more: L("Corporate website of MTN Congo: custom WordPress theme and plugins.", "Site corporate de MTN Congo : thème et plugins WordPress sur mesure."),
     },
   },
 
@@ -519,7 +651,7 @@ export const performances = [
       status: "Live",
       role: L("Full-Stack Developer", "Développeur full-stack"),
       team: STUDIO,
-      year: "2023 — 2024",
+      year: "2023 – 2024",
       stack: ["Vue.js", "Laravel", "Python", "Node.js", "GPT AI", "Tailwind CSS"],
       features: [L("All-in-one WhatsApp marketing", "Marketing WhatsApp tout-en-un"), L("AI-assisted automation", "Automatisation assistée par IA")],
       more: L("The all-in-one, easy-to-use WhatsApp marketing AI tool to grow sales and qualify top clients.", "L'outil IA de marketing WhatsApp tout-en-un et simple pour booster les ventes et qualifier les meilleurs clients."),
@@ -582,6 +714,53 @@ export const performances = [
       stack: ["Vue.js", "Laravel", "Tailwind CSS"],
       features: [L("Backlink discovery", "Recherche de backlinks"), L("Referral link management", "Gestion des liens de référence")],
       more: L("Platform to find backlinks for your reference links.", "Plateforme pour trouver des backlinks vers vos liens de référence."),
+    },
+  },
+  {
+    id: "omniqa",
+    icon: favicon("https://www.omniqa.io/"),
+    label: "OMNIQA",
+    bg: "#FFFFFF",
+    isLink: true,
+    embed: false,
+    url: "https://www.omniqa.io/",
+    get content() { return appWindow(this); },
+    properties: {
+      category: L("SaaS · Customer relations", "SaaS · Relation client"),
+      status: "Live",
+      role: L("Developer & support", "Développeur & support"),
+      client: "KAMGOKO Technologies",
+      team: KAMGOKO,
+      features: [
+        L("WhatsApp, chat, e-mail and phone in one queue", "WhatsApp, chat, e-mail et téléphone dans une file unique"),
+        L("Cases, team routing and knowledge base", "Dossiers, routage par équipe et base de connaissances"),
+        L("Quality metrics: delays, volumes, satisfaction", "Indicateurs qualité : délais, volumes, satisfaction"),
+      ],
+      more: L("Customer-relations platform published by KAMGOKO. I work on its development and provide support.", "Plateforme de relation client éditée par KAMGOKO. Je participe à son développement et en assure le support."),
+    },
+  },
+  {
+    id: "smartclass",
+    icon: favicon("https://smartclass.one/"),
+    label: "SmartClass",
+    bg: "#FFFFFF",
+    isLink: true,
+    embed: false,
+    url: "https://smartclass.one/",
+    get content() { return appWindow(this); },
+    properties: {
+      category: L("EdTech · E-learning", "EdTech · E-learning"),
+      status: "Live",
+      role: L("WordPress Developer", "Développeur WordPress"),
+      client: "ETERNITY CO · via KAMGOKO",
+      team: KAMGOKO,
+      stack: ["WordPress"],
+      features: [
+        L("Certified course catalogue", "Catalogue de formations certifiantes"),
+        L("Course creation and sales by trainers", "Création et vente de cours par les formateurs"),
+        L("Mobile-money payment", "Paiement mobile money"),
+      ],
+      more: L("Francophone e-learning platform of ETERNITY CO.", "Plateforme e-learning francophone d'ETERNITY CO."),
     },
   },
   {

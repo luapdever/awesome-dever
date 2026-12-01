@@ -34,9 +34,20 @@ export const celtiisProjects = [
     stack: [],
     link: { label: "clubpresse.celtiis.bj", url: "https://clubpresse.celtiis.bj/" },
   },
+  {
+    id: "celtiis-mon-compte",
+    name: "Celtiis Mon compte",
+    tag: L("Telecom · Customer account", "Télécom · Espace client"),
+    desc: L(
+      "Celtiis customer account portal, delivered via KAMGOKO. Architecture and details of my role are covered by an NDA and are not disclosed.",
+      "Espace client Mon compte de Celtiis, réalisé via KAMGOKO. L’architecture et les détails de mon rôle sont couverts par un NDA et ne sont pas divulgués."
+    ),
+    stack: [],
+    link: { label: "moncompte.celtiis.bj", url: "https://moncompte.celtiis.bj/" },
+  },
 ].map((project) => ({
   ...project,
-  client: "Celtiis · via KAMGOKO",
+  client: "Celtiis Bénin (SBIN) · via KAMGOKO",
   year: "2026",
   status: "Enterprise",
 }));

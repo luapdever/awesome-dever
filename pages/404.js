@@ -6,9 +6,9 @@ import Seo from "../src/components/global/seo";
 function Custom404() {
   return (
     <>
-      <Seo path="/404" title="Page introuvable (404) — Paul Mèdédji ZANNOU" noindex />
+      <Seo path="/404" title="Page introuvable (404) | Paul Mèdédji ZANNOU" noindex />
       <div className={styles.block404}>
-        <h1>404 — cette page a pris un autre chemin.</h1>
+        <h1>404 : cette page a pris un autre chemin.</h1>
         <div>
           <Link href={"/"}>
             <div className="button">Retour à l&apos;accueil</div>

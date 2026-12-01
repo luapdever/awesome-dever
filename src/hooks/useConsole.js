@@ -17,19 +17,19 @@ const T = {
   fr: {
     needId: "Avant de discuter avec PaulBot, présente-toi 👇",
     nick: "pseudo ›",
-    modeHint: "Comment Paul peut-il te recontacter ? — tape : email · phone · incognito",
+    modeHint: "Comment Paul peut-il te recontacter ? Tape : email · phone · incognito",
     mode: "recontact (email/phone/incognito) ›",
     email: "ton@email.com ›",
     phone: "téléphone (format international, ex. +229…) ›",
     ques: "ta question à PaulBot ›",
     badNick: ">>> indique un pseudo.",
-    badMode: ">>> choix invalide — tape email, phone ou incognito.",
+    badMode: ">>> choix invalide, tape email, phone ou incognito.",
     badEmail: ">>> email invalide.",
     badPhone: ">>> numéro invalide (format international, ex. +22990000000).",
-    incognito: "Mode anonyme — seul ton pseudo est conservé.",
-    chatOn: "Mode PaulBot activé — écris tes questions directement. Tape « exit » pour sortir.",
+    incognito: "Mode anonyme : seul ton pseudo est conservé.",
+    chatOn: "Mode PaulBot activé, écris tes questions directement. Tape « exit » pour sortir.",
     left: "Mode PaulBot fermé. « ask » pour revenir · « exit » (à nouveau) ferme le terminal.",
-    ready: (n) => `Bien, ${n} ! Mode PaulBot activé — pose tes questions directement. « exit » pour sortir.`,
+    ready: (n) => `Bien, ${n} ! Mode PaulBot activé, pose tes questions directement. « exit » pour sortir.`,
     thinking: "PaulBot réfléchit…",
     label: "PaulBot",
     error: "PaulBot est momentanément indisponible. Réessaie, ou écris à hi@paulzannou.com.",
@@ -41,19 +41,19 @@ const T = {
   en: {
     needId: "Before chatting with PaulBot, introduce yourself 👇",
     nick: "nickname ›",
-    modeHint: "How can Paul reach you back? — type: email · phone · incognito",
+    modeHint: "How can Paul reach you back? Type: email · phone · incognito",
     mode: "reach-back (email/phone/incognito) ›",
     email: "you@email.com ›",
     phone: "phone (international format, e.g. +229…) ›",
     ques: "your question for PaulBot ›",
     badNick: ">>> please enter a nickname.",
-    badMode: ">>> invalid choice — type email, phone or incognito.",
+    badMode: ">>> invalid choice, type email, phone or incognito.",
     badEmail: ">>> invalid email.",
     badPhone: ">>> invalid number (international format, e.g. +22990000000).",
-    incognito: "Anonymous mode — only your nickname is kept.",
-    chatOn: "PaulBot mode on — just type your questions. Type “exit” to leave.",
+    incognito: "Anonymous mode: only your nickname is kept.",
+    chatOn: "PaulBot mode on, just type your questions. Type “exit” to leave.",
     left: "PaulBot mode closed. “ask” to return · “exit” again closes the terminal.",
-    ready: (n) => `Alright, ${n}! PaulBot mode on — just type your questions. “exit” to leave.`,
+    ready: (n) => `Alright, ${n}! PaulBot mode on, just type your questions. “exit” to leave.`,
     thinking: "PaulBot is thinking…",
     label: "PaulBot",
     error: "PaulBot is momentarily unavailable. Try again, or email hi@paulzannou.com.",
@@ -268,7 +268,7 @@ export const useConsole = (lang = "fr") => {
     } else {
       output = (
         <p>
-          {">>> "}command not found: <b>{name}</b> — type <b className="or">help</b> to see
+          {">>> "}command not found: <b>{name}</b>. Type <b className="or">help</b> to see
           available commands.
         </p>
       );

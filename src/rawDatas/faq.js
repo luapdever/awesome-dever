@@ -10,8 +10,8 @@ export const faqItems = [
   {
     q: L("Is Paul available for a mission?", "Paul est-il disponible pour une mission ?"),
     a: L(
-      "He studies freelance and full-time opportunities, remote or based in Cotonou, Benin. The fastest way to know is to write to hi@paulzannou.com — or to paste your job posting into PaulBot, which returns a structured fit analysis.",
-      "Il étudie les opportunités en freelance comme en poste, à distance ou depuis Cotonou (Bénin). Le plus rapide est d'écrire à hi@paulzannou.com — ou de coller votre offre dans PaulBot, qui renvoie une analyse d'adéquation structurée."
+      "He studies freelance and full-time opportunities, remote or based in Cotonou, Benin. The fastest way to know is to write to hi@paulzannou.com, or to paste your job posting into PaulBot, which returns a structured fit analysis.",
+      "Il étudie les opportunités en freelance comme en poste, à distance ou depuis Cotonou (Bénin). Le plus rapide est d'écrire à hi@paulzannou.com, ou de coller votre offre dans PaulBot, qui renvoie une analyse d'adéquation structurée."
     ),
   },
   {

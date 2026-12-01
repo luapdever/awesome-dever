@@ -273,7 +273,7 @@ function Content() {
     { label: t.miFullscreen, fn: toggleFullscreen },
     { label: lang === "fr" ? "Redémarrer le système" : "Restart system", fn: () => window.location.reload() },
     { divider: true },
-    { label: lang === "fr" ? "Suspendre — retour au portfolio" : "Suspend — back to portfolio", fn: suspendOs, accent: true },
+    { label: lang === "fr" ? "Suspendre (retour au portfolio)" : "Suspend (back to portfolio)", fn: suspendOs, accent: true },
   ];
 
   // Play a short beep at the current volume so the control is genuinely audible.

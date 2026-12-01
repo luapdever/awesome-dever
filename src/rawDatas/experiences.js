@@ -20,12 +20,24 @@ export const experiences = [
     summary: L("Broad skills acquired through projects for MTN, Moov, Celtiis, Orabank and other major accounts (telecom, media, banking).", "Nombreuses compétences acquises via des projets pour MTN, Moov, Celtiis, Orabank et d'autres grands comptes (télécoms, médias, banque)."),
     highlights: [
       L(
-        "2026 · Celtiis (via KAMGOKO): public website, Business and Club Presse. Architecture and details of my role are covered by an NDA.",
-        "2026 · Celtiis (via KAMGOKO) : site grand public, Business et Club Presse. Architecture et détails de mon rôle sous NDA."
+        "2026 · Celtiis (via KAMGOKO): public website, Business, Club Presse and Mon compte. Architecture and details of my role are covered by an NDA.",
+        "2026 · Celtiis (via KAMGOKO) : site grand public, Business, Club Presse et Mon compte. Architecture et détails de mon rôle sous NDA."
       ),
       L(
-        "2022–2025 · MTN & Moov: corporate sites (MTN Benin, MTN Congo, Moov Africa Togo), MyMTN Selfcare (Vue.js) and the MonRouteur activation page. Custom themes/plugins, RESTful APIs, performance.",
-        "2022–2025 · MTN & Moov : sites corporate (MTN Bénin, MTN Congo, Moov Africa Togo), MyMTN Selfcare (Vue.js) et la page d'activation MonRouteur. Thèmes/plugins sur mesure, APIs RESTful, performance."
+        "OMNIQA (omniqa.io), the customer-relations platform published by KAMGOKO: development and support.",
+        "OMNIQA (omniqa.io), la plateforme de relation client éditée par KAMGOKO : développement et support."
+      ),
+      L(
+        "SmartClass (smartclass.one): WordPress e-learning platform for ETERNITY CO.",
+        "SmartClass (smartclass.one) : plateforme e-learning WordPress pour ETERNITY CO."
+      ),
+      L(
+        "In charge of the Jenkins environment for the studio's CI/CD pipelines.",
+        "Responsable de l'environnement Jenkins pour les pipelines CI/CD du studio."
+      ),
+      L(
+        "2022–2026 · MTN & Moov: WordPress corporate sites (MTN Benin, MTN Congo, Moov Africa Togo), MyMTN Selfcare (Vue.js) and the MonRouteur activation page. Custom themes/plugins, RESTful APIs, performance.",
+        "2022–2026 · MTN & Moov : sites corporate WordPress (MTN Bénin, MTN Congo, Moov Africa Togo), MyMTN Selfcare (Vue.js) et la page d'activation MonRouteur. Thèmes/plugins sur mesure, APIs RESTful, performance."
       ),
     ],
     stack: ["WordPress", "PHP", "Vue.js", "Node.js", "Docker", "Jenkins", "Keycloak"],
@@ -37,12 +49,12 @@ export const experiences = [
     org: "France Assist",
     client: "France Assist",
     type: L("Collaboration", "Collaboration"),
-    period: L("2024 – 2025", "2024 – 2025"),
+    period: L("2024 – Present", "2024 – Présent"),
     start: "2024-01",
-    end: "2025-12",
-    current: false,
+    end: null,
+    current: true,
     location: "Remote",
-    summary: L("Emilia Cross : a dating app (Flutter mobile + PWA) with per-minute billed live video.", "Emilia Cross : une application de rencontre (Flutter mobile + PWA) à visio facturée à la minute."),
+    summary: L("Emilia Cross (live-video dating app), ANAFRA (U.S. company formation) and Anaya Live Agency (TikTok LIVE agency website).", "Emilia Cross (app de rencontre en visio), ANAFRA (création de sociétés aux États-Unis) et Anaya Live Agency (site d'agence TikTok LIVE)."),
     highlights: [
       L(
         "Built end to end: Flutter clients (mobile + PWA) + a NestJS backend (multi-service API + dedicated WebSocket server).",
@@ -56,13 +68,21 @@ export const experiences = [
         "Firebase push notifications, Google Cloud storage, media pipeline (FFmpeg/Sharp) and application monitoring.",
         "Notifications push Firebase, stockage Google Cloud, pipeline média (FFmpeg/Sharp) et supervision applicative."
       ),
+      L(
+        "ANAFRA (anafra-usa.com): U.S. company formation platform designed, built and deployed single-handedly. NestJS microservices over NATS, Prisma/PostgreSQL, Stripe, Next.js client space and back office, Docker/Traefik with encrypted backups and Prometheus/Grafana/Loki.",
+        "ANAFRA (anafra-usa.com) : plateforme de création de sociétés américaines conçue, développée et déployée seul. Microservices NestJS reliés par NATS, Prisma/PostgreSQL, Stripe, espace client et back-office Next.js, Docker/Traefik avec sauvegardes chiffrées et Prometheus/Grafana/Loki."
+      ),
+      L(
+        "Anaya Live Agency (anayaliveagency.com): bilingual TikTok LIVE agency website, hardened Express server and an application form generated from HubSpot.",
+        "Anaya Live Agency (anayaliveagency.com) : site bilingue d'agence TikTok LIVE, serveur Express durci et formulaire de candidature généré depuis HubSpot."
+      ),
     ],
-    stack: ["Flutter", "NestJS", "TypeScript", "PostgreSQL", "Socket.io", "Agora RTC", "Stripe", "Firebase", "Docker"],
-    links: [{ label: "emiliacross.com", url: "https://emiliacross.com/" }, { label: "Étude de cas", url: "/blog/emilia-cross-visio-facturee-a-la-minute" }],
+    stack: ["Flutter", "NestJS", "Next.js", "TypeScript", "PostgreSQL", "Prisma", "NATS", "Socket.io", "Agora RTC", "Stripe", "Firebase", "Docker"],
+    links: [{ label: "emiliacross.com", url: "https://emiliacross.com/" }, { label: "anafra-usa.com", url: "https://anafra-usa.com/" }, { label: "anayaliveagency.com", url: "https://anayaliveagency.com/" }, { label: "Étude de cas", url: "/blog/emilia-cross-visio-facturee-a-la-minute" }],
   },
   {
     id: "ccib",
-    role: L("Backend Developer", "Développeur backend"),
+    role: L("Desktop Application Developer", "Développeur d'applications desktop"),
     // `org` est une CHAÎNE (5 consommateurs l'affichent brut, sans tx()) → on
     // garde le nom OFFICIEL français de l'institution béninoise, valable dans les
     // deux langues comme tout nom propre. Avant, la timeline FR affichait le
@@ -75,14 +95,14 @@ export const experiences = [
     end: "2023-12",
     current: false,
     location: "Cotonou, Benin",
-    summary: L("Confidential engagement for a public institution, under NDA.", "Prestation confidentielle pour une institution publique, sous NDA."),
+    summary: L("Desktop application development for a public institution.", "Développement d'applications desktop pour une institution publique."),
     highlights: [
       L(
-        "Project details are covered by a non-disclosure agreement (NDA).",
-        "Détails du projet couverts par un accord de confidentialité (NDA)."
+        "Desktop invoice-management application. Other project details are covered by a non-disclosure agreement (NDA).",
+        "Application desktop de gestion des factures. Les autres détails du projet sont couverts par un accord de confidentialité (NDA)."
       ),
     ],
-    stack: ["Node.js", "Express", "MySQL"],
+    stack: [],
     links: [],
   },
   {

@@ -31,7 +31,7 @@ function AppStore() {
 
       <section className={styles.list}>
         {mobilePerformances.map((app, i) => {
-          const meta = [app.metric, app.platform, app.year && app.year !== "—" ? app.year : null].filter(Boolean);
+          const meta = [app.metric, app.platform, app.year && app.year !== "–" ? app.year : null].filter(Boolean);
           return (
           <div className={styles.card} key={i}>
             {app.confidential ? (

@@ -100,7 +100,7 @@ export default function Article({ post, prev, next }) {
     <>
       <Seo
         path={`/blog/${post.slug}`}
-        title={`${title} — ${L === "en" ? "The blog" : "Le blog"}`}
+        title={`${title} | ${L === "en" ? "The blog" : "Le blog"}`}
         description={excerpt}
         image={post.cover}
         type="article"
@@ -136,7 +136,7 @@ export default function Article({ post, prev, next }) {
                   poster={post.cover}
                   alt={title}
                   duration={post.videoDuration}
-                  caption={L === "en" ? "Tap to play — 7 seconds of pure failure" : "Clique pour lancer — 7 secondes d'échec intégral"}
+                  caption={L === "en" ? "Tap to play: 7 seconds of pure failure" : "Clique pour lancer : 7 secondes d'échec intégral"}
                 />
               ) : (
                 <img src={post.cover} alt={title} loading="eager" />
@@ -170,7 +170,7 @@ export default function Article({ post, prev, next }) {
           {gallery.length > 0 && (
             <div className={styles.gallery}>
               {gallery.map((src, i) => (
-                <img key={i} src={src} alt={`${post.title} — ${i + 2}`} loading="lazy" />
+                <img key={i} src={src} alt={`${post.title} · ${i + 2}`} loading="lazy" />
               ))}
             </div>
           )}

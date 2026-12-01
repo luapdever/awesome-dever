@@ -3,6 +3,7 @@
     "profil": "Profile",
     "exp": "Professional Experience",
     "projets": "Featured Projects",
+    "others": "Other work",
     "tech": "Technical Skills",
     "soft": "Soft Skills",
     "contact": "Contact",
@@ -13,7 +14,7 @@
     "client": "Client",
     "privateProj": "Private project (institutional)",
     "confidential": "Confidential project",
-    "ndaNote": "Details hidden — non-disclosure agreement (NDA)",
+    "ndaNote": "Details hidden, non-disclosure agreement (NDA)",
     "exportPdf": "Export to PDF",
     "profilLabel": "Profile",
     "langLabel": "Language",
@@ -43,34 +44,166 @@
   ],
   "experiences": [
     {
+      "role": "Full-Stack & Real-Time Engineer",
+      "org": "France Assist",
+      "period": "2024 – Present",
+      "note": "Remote collaboration: design, development, deployment and maintenance of the company's apps",
+      "bullets": [
+        {
+          "v": [
+            "fullstack",
+            "frontend",
+            "backend",
+            "devops"
+          ],
+          "t": "Emilia Cross (live-video dating app): architecture and development of the NestJS backend (multi-service API and dedicated WebSocket server) and the Flutter clients (mobile and PWA); Agora video billed per minute with credits, Stripe payments and payouts, KYC, RBAC and 2FA."
+        },
+        {
+          "v": [
+            "frontend"
+          ],
+          "t": "Emilia Cross Flutter interfaces (mobile and PWA): video calls, real-time messaging, deep links and 8 languages; Nuxt back office (Vue.js, Pinia, Tailwind, Chart.js) with validated forms and internationalization."
+        },
+        {
+          "v": [
+            "backend"
+          ],
+          "t": "Real-time business logic: credits deducted at regular intervals during a call after a free period, cut-off when credits run out, Stripe webhooks, push notifications (FCM), SMS (Twilio, Vonage) and e-mail (Brevo)."
+        },
+        {
+          "v": [
+            "fullstack",
+            "frontend",
+            "backend"
+          ],
+          "t": "Admin back office: profile and KYC moderation, support tickets, deep-link referral program and per-influencer KPI dashboards."
+        },
+        {
+          "v": [
+            "fullstack",
+            "backend",
+            "devops"
+          ],
+          "t": "Release and operations: Docker Compose, Nginx and Let's Encrypt, GitLab CI, error tracking (GlitchTip) and uptime monitoring (Uptime Kuma); ongoing corrective and evolutive maintenance of the production apps."
+        },
+        {
+          "v": [
+            "fullstack",
+            "frontend",
+            "backend"
+          ],
+          "t": "ANAFRA (2026): U.S. company formation platform designed, built and deployed single-handedly: NestJS microservices over NATS, Prisma/PostgreSQL, Stripe, Next.js client space and back office."
+        },
+        {
+          "v": [
+            "devops"
+          ],
+          "t": "ANAFRA (2026): infrastructure designed and run single-handedly: Docker and Traefik, encrypted secrets (SOPS), encrypted backups (restic), Prometheus, Grafana, Loki and cAdvisor monitoring, GitLab CI with an image registry."
+        },
+        {
+          "v": [
+            "fullstack",
+            "frontend",
+            "backend"
+          ],
+          "t": "Anaya Live Agency (2026): bilingual website for a TikTok LIVE agency, hardened Express server and an application form connected to HubSpot."
+        }
+      ]
+    },
+    {
       "role": "Full-Stack Software Engineer",
       "org": "KAMGOKO Technologies",
       "period": "January 2022 – Present",
-      "note": "Web services for major accounts (telecom, media, banking) — MTN, Moov, Celtiis, Orabank",
+      "note": "Digital studio behind OMNIQA: work for major telecom (MTN, Moov, Celtiis) and banking (Orabank) accounts",
       "bullets": [
-        "2026 · Celtiis (via KAMGOKO) — Web development for a telecom operator.",
-        "2022 – 2025 · MTN & Moov — Corporate websites for MTN Benin, MTN Congo and Moov Africa Togo, the MyMTN Selfcare app (Vue.js) and the MonRouteur activation page: custom WordPress themes/plugins, RESTful API integration and performance optimization."
+        {
+          "v": [
+            "fullstack",
+            "frontend"
+          ],
+          "t": "MTN Benin: frontend development of the MyMTN Selfcare (Vue.js SPA: plans, purchases, account, semantic FAQ search), the Y'ello Connect SSO portal, the MonRouteur activation page and the Y'ello Tickets support tool."
+        },
+        {
+          "v": [
+            "backend",
+            "devops"
+          ],
+          "t": "MTN Benin: contributed to the MyMTN Selfcare, the Y'ello Connect SSO portal, the Y'ello Tickets support tool and the MonRouteur activation page."
+        },
+        {
+          "v": [
+            "fullstack",
+            "frontend",
+            "backend",
+            "devops"
+          ],
+          "t": "Custom WordPress sites (themes, plugins, multilingual, performance, SEO): mtn.bj, built in 2022 and maintained until October 25, 2026; the supplier portal, built in 2022 and maintained until November 30, 2026; the Y'ello Market marketplace (WooCommerce); the MTN Congo corporate site; the Moov Africa Togo corporate site (moov-africa.tg), also on WordPress."
+        },
+        {
+          "v": [
+            "fullstack",
+            "frontend",
+            "backend"
+          ],
+          "t": "Integration of MTN's REST APIs, state management and rendering optimization for an audience of over one million subscribers."
+        },
+        {
+          "v": [
+            "devops"
+          ],
+          "t": "MonRouteur: activation page served by Nginx, release and operations."
+        },
+        {
+          "v": [
+            "fullstack",
+            "frontend",
+            "backend",
+            "devops"
+          ],
+          "t": "OMNIQA (omniqa.io), a customer-relations platform published by KAMGOKO: development and support. It brings customer requests from WhatsApp, chat, e-mail and phone into a single queue, with cases, team routing, a knowledge base and quality metrics."
+        },
+        {
+          "v": [
+            "fullstack",
+            "frontend",
+            "backend"
+          ],
+          "t": "SmartClass (smartclass.one), a francophone e-learning platform by ETERNITY CO: WordPress site with certified course catalogue, events, course sales by trainers and mobile-money payment."
+        },
+        {
+          "v": [
+            "fullstack",
+            "frontend",
+            "backend",
+            "devops"
+          ],
+          "t": "Celtiis Benin (SBIN), 2026: four public websites (main site, Business, Club Presse, Mon compte); the details of the work are covered by an NDA."
+        },
+        {
+          "v": [
+            "fullstack",
+            "backend",
+            "devops"
+          ],
+          "t": "In charge of the Jenkins environment: CI/CD pipelines to build, test and deploy the studio's projects."
+        }
       ]
     },
     {
-      "role": "Full-Stack & Real-Time Engineer",
-      "org": "France Assist",
-      "period": "2024 – 2025",
-      "note": "Collaboration — Emilia Cross, a dating app (Flutter + PWA), live video",
-      "bullets": [
-        "Built Emilia Cross end to end — Flutter clients (mobile app + PWA) and a NestJS backend (multi-service API + dedicated WebSocket server): video streaming, KYC, payments & payouts.",
-        "Per-minute credit-based billing, Stripe payments, KYC verification, access control (fine-grained RBAC, permission-gated endpoints) and 2FA.",
-        "Referral program (native & PWA deep links) and a Vue.js BI back-office: per-influencer KPIs (referrals, 30/7-day signups, active accounts, KYC) computed in a single SQL aggregate query (FILTER clauses), with privacy-safe projections.",
-        "Agora RTC video integration, Firebase notifications, Google Cloud storage and application monitoring."
-      ]
-    },
-    {
-      "role": "Backend Developer",
-      "org": "CCIB — Chamber of Commerce and Industry of Benin",
+      "role": "Desktop Application Developer",
+      "org": "CCIB (Chamber of Commerce and Industry of Benin)",
       "period": "2022 – 2023",
-      "note": "Contract for a public institution",
+      "note": "Engagement for a public institution",
       "bullets": [
-        "Backend development of a web application for a public institution."
+        {
+          "v": [
+            "fullstack",
+            "frontend",
+            "backend",
+            "devops"
+          ],
+          "t": "Development of a desktop invoice-management application for the institution; other project details are covered by an NDA."
+        }
       ]
     },
     {
@@ -79,111 +212,61 @@
       "period": "Oct. 2021 – Dec. 2021",
       "note": "",
       "bullets": [
-        "Consolidated foundations in PHP, Vue.js and Nuxt.js: reactive interfaces, reusable components, Webpack optimization and Agile collaboration.",
-        "Very first steps in Node.js — still learning the ropes."
+        {
+          "v": [
+            "fullstack",
+            "frontend",
+            "backend",
+            "devops"
+          ],
+          "t": "Reactive Vue.js and Nuxt.js interfaces on a PHP base: reusable components, Webpack optimization, Agile teamwork."
+        },
+        {
+          "v": [
+            "fullstack",
+            "backend"
+          ],
+          "t": "First steps with Node.js."
+        }
       ]
     },
     {
-      "role": "Web & Mobile Developer — Internship",
+      "role": "Web & Mobile Developer (internship)",
       "org": "Web Marina Agency",
       "period": "2020 – 2021",
       "note": "",
       "bullets": [
-        "Contributed to the development of innovative iOS/Android mobile apps with Flutter.",
-        "Implemented intuitive interfaces and API integration for an optimal user experience."
+        {
+          "v": [
+            "fullstack",
+            "frontend",
+            "backend",
+            "devops"
+          ],
+          "t": "Contributed to iOS and Android mobile apps built with Flutter."
+        },
+        {
+          "v": [
+            "fullstack",
+            "frontend",
+            "backend"
+          ],
+          "t": "Interface and API integration for a smooth user experience."
+        }
       ]
     }
   ],
   "projects": [
     {
-      "id": "celtiis",
-      "hidden": true,
-      "company": "Celtiis (via KAMGOKO)",
-      "year": "2026",
-      "type": "Web development — telecom operator"
-    },
-    {
-      "id": "mtn-sites",
-      "name": "MTN Benin & MTN Congo corporate websites",
-      "year": "2022 – 2025",
-      "role": "WordPress Developer",
-      "impact": "MTN audience: 1M+ subscribers",
-      "client": "MTN Group (via KAMGOKO)",
-      "desc": "Corporate showcase websites for two major telecom operators: custom themes, tailored plugins, multilingual content management and performance/SEO optimization.",
-      "stack": [
-        "WordPress",
-        "PHP",
-        "JavaScript",
-        "SASS"
-      ],
-      "links": [
-        {
-          "label": "mtn.bj",
-          "href": "https://www.mtn.bj/"
-        },
-        {
-          "label": "mtn.cg",
-          "href": "http://mtn.cg/"
-        }
-      ]
-    },
-    {
-      "id": "mymtn",
-      "name": "MyMTN Selfcare & MonRouteur",
-      "year": "2022 – 2025",
-      "role": "Frontend Developer",
-      "impact": "1M+ MTN subscribers",
-      "client": "MTN Benin (via KAMGOKO)",
-      "desc": "Subscriber Selfcare app (SPA) — plans, purchases and account management — and the MonRouteur page for activating plans/data when the balance or bundle is depleted. RESTful API integration, advanced state management and UX optimization.",
-      "stack": [
-        "Vue.js",
-        "Nuxt.js",
-        "REST API",
-        "SASS",
-        "Webpack"
-      ],
-      "links": [
-        {
-          "label": "my.mtn.bj",
-          "href": "https://my.mtn.bj/"
-        },
-        {
-          "label": "monrouteur.mtn.bj",
-          "href": "https://monrouteur.mtn.bj/forfaits/"
-        }
-      ]
-    },
-    {
-      "id": "vantia-beacon",
-      "name": "Beacon — Scheduled internal broadcast (desktop app)",
-      "year": "2023",
-      "role": "Desktop Developer (Electron)",
-      "client": "Client under NDA",
-      "desc": "Cross-platform Electron desktop app broadcasting scheduled internal messages onto employee workstations: composing and scheduling publications (text, video, audio, flash message, scrolling ticker), rendered as always-on-top frameless overlay windows (transparent, kiosk mode blocking Alt+F4, multi-monitor aware), real-time delivery over WebSocket (Socket.io), and defer/snooze of publications persisted in a local SQLite database. Secure IPC bridge (contextBridge + contextIsolation) between the main and renderer processes, multi-file media upload to a REST API (multipart, Bearer auth), native sound notifications, and packaging/distribution via electron-builder.",
-      "stack": [
-        "Electron",
-        "electron-builder",
-        "Node.js",
-        "Vue.js",
-        "SQLite (sqlite3)",
-        "Socket.io",
-        "IPC · contextBridge",
-        "Axios / REST",
-        "Froala",
-        "Plyr"
-      ]
-    },
-    {
       "id": "emilia",
-      "name": "Emilia Cross — Live-video dating app",
-      "year": "2024 – 2025",
-      "role": "Full-stack (Flutter + NestJS) & real-time",
+      "name": "Emilia Cross · Live-video dating app",
+      "year": "2024 – Present",
+      "role": "Architect & full-stack developer (Flutter + NestJS)",
       "impact": "2,000+ real-time users",
       "client": "France Assist",
-      "desc": "A Flutter mobile app + PWA where connections are made over per-minute billed live video: video streaming, KYC (Stripe Identity), Stripe payments & payouts, partner discovery and real-time messaging. Flutter clients + multi-service NestJS backend (API + dedicated WebSocket server) with RBAC, 2FA and monitoring. Referral program (native & PWA deep links) and a Vue.js BI back-office: per-influencer KPIs computed in a single SQL aggregate query (FILTER clauses), through permission-gated, privacy-safe endpoints.",
+      "desc": "A Flutter mobile app + PWA where connections are made over live video billed per minute. Multi-service NestJS backend (API + dedicated WebSocket server): Agora video, credit system, Stripe payments and payouts, KYC (Stripe Identity), fine-grained RBAC and 2FA. Referral program with native & PWA deep links and a BI back office: per-influencer KPIs computed in a single SQL aggregate query. Firebase notifications, media pipeline (FFmpeg/Sharp), monitoring.",
       "stack": [
         "Flutter",
-        "Vue.js",
         "NestJS",
         "TypeScript",
         "PostgreSQL",
@@ -191,6 +274,7 @@
         "Agora RTC",
         "Stripe",
         "Firebase",
+        "Vue.js",
         "Docker",
         "GitLab CI/CD"
       ],
@@ -202,39 +286,110 @@
       ]
     },
     {
-      "id": "paulbot",
-      "name": "PaulBot — AI portfolio assistant",
-      "year": "2025",
-      "role": "Full-stack & AI integration",
-      "client": "Personal project",
-      "desc": "A conversational assistant embedded in my portfolio that answers visitors' questions about my background. Dedicated NestJS backend streaming tokens (SSE) from an OpenAI-compatible LLM (Groq — Llama 3.3 70B), hot-swappable to a self-hosted Ollama with no code change. Context-stuffing strategy (the full profile fits the model's context window, so no RAG needed yet) on a RAG-ready architecture. Prompt-level guardrails keep it on-topic and NDA-safe, a marker system lets it navigate the site, and in-memory sessions auto-generate a PDF transcript emailed at the end of each conversation.",
+      "id": "anafra",
+      "name": "ANAFRA · U.S. company formation",
+      "year": "2026",
+      "role": "Architect & full-stack / DevOps developer (solo)",
+      "client": "France Assist",
+      "desc": "Platform for international founders who form and run a U.S. company (LLC / C-Corp) from abroad: guided questionnaire, state selection, KYC, filing, EIN, documents, subscriptions and recurring billing. NestJS microservices (auth, formation, payments, notifications) connected through NATS, Prisma/PostgreSQL, Stripe; Next.js client space and back office; Docker and Traefik infrastructure, SOPS secrets, encrypted backups, Prometheus/Grafana/Loki monitoring.",
       "stack": [
         "NestJS",
-        "TypeScript",
-        "Groq / Llama 3.3",
-        "Ollama",
-        "SSE streaming",
         "Next.js",
-        "Docker"
+        "TypeScript",
+        "Prisma",
+        "PostgreSQL",
+        "NATS",
+        "Redis",
+        "Stripe",
+        "Docker",
+        "Traefik",
+        "Prometheus",
+        "Grafana",
+        "GitLab CI/CD"
+      ],
+      "links": [
+        {
+          "label": "anafra-usa.com",
+          "href": "https://anafra-usa.com/"
+        }
       ]
     },
     {
-      "id": "portfolio",
-      "name": "Luap Dever — Interactive portfolio “PaulBrain OS”",
+      "id": "mtn",
+      "name": "MTN Benin digital ecosystem",
+      "year": "2022 – 2026",
+      "role": "Frontend & WordPress developer",
+      "impact": "Audience: 1M+ subscribers",
+      "client": "MTN Benin (via KAMGOKO)",
+      "desc": "MyMTN Selfcare (Vue.js SPA: plans, purchases, account), Y'ello Connect SSO portal, MonRouteur activation page, Y'ello Market marketplace, the mtn.bj corporate site and supplier portal, plus the MTN Congo corporate site. Custom WordPress themes and plugins, REST API integration, state management, performance and SEO. mtn.bj and the supplier portal, built in 2022, were maintained until October 25 and November 30, 2026.",
+      "stack": [
+        "Vue.js",
+        "Nuxt.js",
+        "WordPress",
+        "WooCommerce",
+        "PHP",
+        "REST API",
+        "SASS"
+      ],
+      "links": [
+        {
+          "label": "my.mtn.bj",
+          "href": "https://my.mtn.bj/"
+        },
+        {
+          "label": "mtn.bj",
+          "href": "https://www.mtn.bj/"
+        },
+        {
+          "label": "mtn.bj/fournisseurs",
+          "href": "https://mtn.bj/fournisseurs/"
+        }
+      ]
+    },
+    {
+      "id": "celtiis",
+      "name": "Celtiis Benin (SBIN) · Public websites",
+      "year": "2026",
+      "role": "Web development",
+      "client": "Celtiis Benin (via KAMGOKO)",
+      "desc": "Four public websites of the telecom operator Celtiis, a brand of SBIN: the main website, Celtiis Business, Club Presse and the Mon compte customer space. The architecture and the details of my role are covered by a non-disclosure agreement (NDA).",
+      "stack": [],
+      "links": [
+        {
+          "label": "celtiis.bj",
+          "href": "https://www.celtiis.bj/"
+        },
+        {
+          "label": "business.celtiis.bj",
+          "href": "https://business.celtiis.bj/"
+        },
+        {
+          "label": "clubpresse.celtiis.bj",
+          "href": "https://clubpresse.celtiis.bj/"
+        },
+        {
+          "label": "moncompte.celtiis.bj",
+          "href": "https://moncompte.celtiis.bj/"
+        }
+      ]
+    },
+    {
+      "id": "paulbrain",
+      "name": "PaulBrain OS & PaulBot · Portfolio with an AI assistant",
       "year": "2025 – 2026",
-      "role": "Design & full-stack development",
+      "role": "Design, full-stack development & AI integration",
       "client": "Personal project",
-      "desc": "Next-generation portfolio with three experiences to choose from: an awwwards-style animated landing (GSAP/ScrollTrigger — preloader, pinned horizontal scroll, kinetic typography, marquees), an in-browser operating system (“PaulBrain OS” — window manager, taskbar, app launcher, Web-Audio-synthesized UI sounds) and an interactive terminal mode. Ships PaulBot, an AI assistant wired to a streaming LLM (SSE), with voice dictation and text-to-speech (Web Speech), an open-source anti-spam captcha (ALTCHA) and PDF conversation export by email. Bilingual (FR/EN), accessible (ARIA, prefers-reduced-motion), responsive and SEO-optimized.",
+      "desc": "Portfolio with three experiences: an animated landing (GSAP/ScrollTrigger), an in-browser operating system (windows, folders, terminal, Web Audio sounds) and an interactive resume. PaulBot, its AI assistant: self-hosted NestJS backend, streamed answers (SSE), hybrid RAG (BM25 + multilingual embeddings) over my own data, anti-hallucination and anti-injection guardrails, failover across several LLM providers, ALTCHA captcha and PDF export of conversations. Bilingual, accessible and SEO-optimized.",
       "stack": [
         "Next.js",
         "React",
-        "GSAP / ScrollTrigger",
-        "Web Audio API",
-        "Web Speech API",
+        "GSAP",
         "NestJS",
+        "TypeScript",
+        "RAG",
         "LLM · SSE",
         "ALTCHA",
-        "CSS Modules"
+        "Docker"
       ],
       "links": [
         {
@@ -244,11 +399,54 @@
       ]
     },
     {
-      "id": "invoicepay",
-      "hidden": true,
-      "company": "CCIB — Chamber of Commerce and Industry of Benin",
-      "year": "2022 – 2023",
-      "type": "Backend development — public institution"
+      "id": "vantia-beacon",
+      "name": "Beacon · Scheduled internal broadcasting (desktop app)",
+      "year": "2023",
+      "role": "Desktop developer (Electron)",
+      "client": "Client under NDA",
+      "desc": "Cross-platform desktop app that broadcasts scheduled internal messages onto employee workstations: publications (text, video, audio, flash, scrolling ticker) shown as always-on-top overlay windows (kiosk mode, multi-monitor), received in real time over WebSocket, with defer and snooze persisted in a local SQLite database. Secure IPC bridge (contextBridge), media upload to a REST API, distribution via electron-builder.",
+      "stack": [
+        "Electron",
+        "Vue.js",
+        "Node.js",
+        "SQLite",
+        "Socket.io",
+        "electron-builder"
+      ]
+    }
+  ],
+  "others": [
+    {
+      "label": "Anaya Live Agency",
+      "href": "https://anayaliveagency.com/"
+    },
+    {
+      "label": "OMNIQA",
+      "href": "https://www.omniqa.io/"
+    },
+    {
+      "label": "SmartClass",
+      "href": "https://smartclass.one/"
+    },
+    {
+      "label": "Moov Africa Togo",
+      "href": "https://moov-africa.tg/"
+    },
+    {
+      "label": "WAPIFY",
+      "href": "https://wapify.co/"
+    },
+    {
+      "label": "NinjaLinking",
+      "href": "https://app.ninjalinking.fr"
+    },
+    {
+      "label": "Miroiterie du Ternois",
+      "href": "https://www.mdtfermetures.com"
+    },
+    {
+      "label": "Sevexchange",
+      "href": "https://sevexchange.com"
     }
   ],
   "skills": [
@@ -354,7 +552,7 @@
   "certificates": [
     "Official Vue.js Certification Program",
     "Tosa WordPress Certification",
-    "Coursera — Python Coding"
+    "Coursera : Python Coding"
   ],
   "languages": [
     {

@@ -12,8 +12,20 @@
     "url": "https://clubpresse.celtiis.bj/"
   },
   {
+    "slug": "celtiis-mon-compte",
+    "url": "https://moncompte.celtiis.bj/"
+  },
+  {
     "slug": "emilia-cross",
     "url": "https://emiliacross.com/"
+  },
+  {
+    "slug": "anafra",
+    "url": "https://anafra-usa.com/"
+  },
+  {
+    "slug": "anaya-live-agency",
+    "url": "https://anayaliveagency.com/"
   },
   {
     "slug": "my-mtn-selfcare",

@@ -13,7 +13,7 @@ const UI = {
   fr: {
     kicker: "Le journal",
     title: "Le blog",
-    subtitle: "Des billets tech, de la culture dev, un peu d'IA — et quelques carnets de voyage.",
+    subtitle: "Des billets tech, de la culture dev, un peu d'IA, et quelques carnets de voyage.",
     searchPh: "Rechercher un article…",
     noResults: "Aucun article ne correspond à ta recherche.",
     minRead: "min de lecture",
@@ -22,7 +22,7 @@ const UI = {
   en: {
     kicker: "The journal",
     title: "The blog",
-    subtitle: "Tech notes, dev culture, a bit of AI — and a few travel journals.",
+    subtitle: "Tech notes, dev culture, a bit of AI, and a few travel journals.",
     searchPh: "Search an article…",
     noResults: "No article matches your search.",
     minRead: "min read",
@@ -145,7 +145,7 @@ export default function BlogIndex() {
   const jsonLd = {
     "@context": "https://schema.org",
     "@type": "Blog",
-    name: L === "en" ? "The blog — Paul Mèdédji Zannou" : "Le blog — Paul Mèdédji Zannou",
+    name: L === "en" ? "The blog | Paul Mèdédji Zannou" : "Le blog | Paul Mèdédji Zannou",
     description: t.subtitle,
     inLanguage: L,
     url: `${ORIGIN}${L === "en" ? "/en" : ""}/blog`,
@@ -164,7 +164,7 @@ export default function BlogIndex() {
     <>
       <Seo
         path="/blog"
-        title={L === "en" ? "The blog — Paul Mèdédji ZANNOU" : "Le blog — Paul Mèdédji ZANNOU"}
+        title={L === "en" ? "The blog | Paul Mèdédji ZANNOU" : "Le blog | Paul Mèdédji ZANNOU"}
         description={t.subtitle}
         image="awesome-dever.png"
         jsonLd={jsonLd}

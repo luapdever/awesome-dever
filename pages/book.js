@@ -50,10 +50,10 @@ const LEAVES = [
     kicker: T("Avant-propos", "Foreword"),
     title: T("Au lecteur", "To the Reader"),
     paras: [
-      T("Ce livre n'a pas la prétention d'un traité. C'est le récit sincère de mon chemin — celui d'un ingénieur qui a cru, très tôt, qu'une idée ne vaut que si l'on ose la bâtir.", "This book makes no claim to be a treatise. It is the sincere account of my path — that of an engineer who believed, very early, that an idea is worth only as much as one dares to build it."),
-      T("Vous y trouverez trois tomes : mon parcours, mes réalisations et leurs leçons, puis un cabinet de lecture — car on ne bâtit bien qu'en se nourrissant des pages des autres. Qu'un débutant y trouve de quoi commencer, et un pair de quoi échanger : ce sera déjà beaucoup.", "You will find three parts here: my journey, my works and their lessons, then a reading room — for one builds well only by feeding on the pages of others. If a beginner finds a place to start, and a peer something to discuss, that will already be much."),
+      T("Ce livre n'a pas la prétention d'un traité. C'est le récit sincère de mon chemin, celui d'un ingénieur qui a cru, très tôt, qu'une idée ne vaut que si l'on ose la bâtir.", "This book makes no claim to be a treatise. It is the sincere account of my path, that of an engineer who believed, very early, that an idea is worth only as much as one dares to build it."),
+      T("Vous y trouverez trois tomes : mon parcours, mes réalisations et leurs leçons, puis un cabinet de lecture, car on ne bâtit bien qu'en se nourrissant des pages des autres. Qu'un débutant y trouve de quoi commencer, et un pair de quoi échanger : ce sera déjà beaucoup.", "You will find three parts here: my journey, my works and their lessons, then a reading room, for one builds well only by feeding on the pages of others. If a beginner finds a place to start, and a peer something to discuss, that will already be much."),
     ],
-    sign: T("P. M. Zannou — Cotonou", "P. M. Zannou — Cotonou"),
+    sign: T("P. M. Zannou, Cotonou", "P. M. Zannou, Cotonou"),
   },
 
   // ---- Sommaire ----
@@ -62,12 +62,12 @@ const LEAVES = [
   // ==================== TOME I ====================
   { kind: "part", id: "tome1", roman: T("Tome Premier", "Part One"), title: T("Le Parcours", "The Journey"), epigraph: T("« On n'apprend jamais mieux qu'en construisant pour de vrai. »", "“Nothing teaches better than building for real.”") },
 
-  { kind: "chapter", chap: 1, kicker: T("2019 · Les commencements", "2019 · The Beginnings"), title: T("Apprendre, sans filet", "Learning Without a Net"), img: "/history/01-benevolat.webp", caption: T("Les débuts — bénévolat, 2019.", "The beginnings — volunteering, 2019."), paras: [
-    T("Tout commence sans budget, sans titre, sans certitude — mais avec une soif d'apprendre qui me tient lieu de capital. Bénévole, je mets la main à tout ce qui se présente, convaincu qu'on n'apprend jamais mieux qu'en bâtissant pour de vrai.", "It all begins with no budget, no title, no certainty — but with a thirst to learn that serves me as capital. As a volunteer, I turn my hand to whatever comes, convinced that nothing teaches better than building for real."),
+  { kind: "chapter", chap: 1, kicker: T("2019 · Les commencements", "2019 · The Beginnings"), title: T("Apprendre, sans filet", "Learning Without a Net"), img: "/history/01-benevolat.webp", caption: T("Les débuts : bénévolat, 2019.", "The beginnings: volunteering, 2019."), paras: [
+    T("Tout commence sans budget, sans titre, sans certitude, mais avec une soif d'apprendre qui me tient lieu de capital. Bénévole, je mets la main à tout ce qui se présente, convaincu qu'on n'apprend jamais mieux qu'en bâtissant pour de vrai.", "It all begins with no budget, no title, no certainty, but with a thirst to learn that serves me as capital. As a volunteer, I turn my hand to whatever comes, convinced that nothing teaches better than building for real."),
   ] },
-  { kind: "chapter", kicker: T("2019 · Les commencements — suite", "2019 · The Beginnings — cont."), paras: [
-    T("Le tout premier appel vient d'un ami, Jafette, qui me demande un coup de main sur un site touchant à la cryptomonnaie. Je m'y jette avec joie : j'y apprends le C, le C++, le Java, le PHP — et surtout, on me sollicite. Dans ma bande du quartier, j'étais le seul à coder ; ce jour-là, je me sens utile, presque important.", "The very first call comes from a friend, Jafette, who asks me to lend a hand on a site touching on cryptocurrency. I throw myself into it with joy: I learn C, C++, Java, PHP — and above all, I am asked. In my neighbourhood crew I was the only one who coded; that day, I feel useful, almost important."),
-    T("De ces mois modestes, je retiens une leçon qui ne me quittera plus : la compétence ne se décrète pas, elle se gagne — ligne après ligne, café après café.", "From those humble months I draw a lesson that never leaves me: skill is not decreed, it is earned — line by line, coffee by coffee."),
+  { kind: "chapter", kicker: T("2019 · Les commencements (suite)", "2019 · The Beginnings (cont.)"), paras: [
+    T("Le tout premier appel vient d'un ami, Jafette, qui me demande un coup de main sur un site touchant à la cryptomonnaie. Je m'y jette avec joie : j'y apprends le C, le C++, le Java, le PHP. Et surtout, on me sollicite. Dans ma bande du quartier, j'étais le seul à coder ; ce jour-là, je me sens utile, presque important.", "The very first call comes from a friend, Jafette, who asks me to lend a hand on a site touching on cryptocurrency. I throw myself into it with joy: I learn C, C++, Java, PHP. And above all, I am asked. In my neighbourhood crew I was the only one who coded; that day, I feel useful, almost important."),
+    T("De ces mois modestes, je retiens une leçon qui ne me quittera plus : la compétence ne se décrète pas, elle se gagne, ligne après ligne, café après café.", "From those humble months I draw a lesson that never leaves me: skill is not decreed, it is earned, line by line, coffee by coffee."),
   ] },
 
   { kind: "chapter", chap: 2, kicker: T("2020 · L'apprentissage", "2020 · The Apprenticeship"), title: T("La rencontre du réel", "Meeting Reality"), img: "/history/02-stage.webp", caption: T("Le stage, 2020.", "The internship, 2020."), paras: [
@@ -76,10 +76,10 @@ const LEAVES = [
   ] },
 
   { kind: "chapter", chap: 3, kicker: T("2021 · Le premier engagement", "2021 · The First Commitment"), title: T("La première pierre", "The First Stone"), img: "/history/03-premier-contrat.webp", caption: T("Premier contrat, 2021.", "First contract, 2021."), paras: [
-    T("Le premier contrat arrive, syndrome de l'imposteur en prime. Chez Octogone Trading, je consolide mes bases — PHP, Vue.js et Nuxt.js — et je fais mes tout premiers pas en Node.js, sans encore rien y maîtriser. Qu'importe : je comprends déjà qu'un pixel bien placé vaut parfois mille explications.", "The first contract arrives, impostor syndrome included. At Octogone Trading, I consolidate my foundations — PHP, Vue.js and Nuxt.js — and take my very first, unsteady steps in Node.js, mastering nothing yet. No matter: I already learn that a well-placed pixel is sometimes worth a thousand explanations."),
+    T("Le premier contrat arrive, syndrome de l'imposteur en prime. Chez Octogone Trading, je consolide mes bases (PHP, Vue.js et Nuxt.js) et je fais mes tout premiers pas en Node.js, sans encore rien y maîtriser. Qu'importe : je comprends déjà qu'un pixel bien placé vaut parfois mille explications.", "The first contract arrives, impostor syndrome included. At Octogone Trading, I consolidate my foundations (PHP, Vue.js and Nuxt.js) and take my very first, unsteady steps in Node.js, mastering nothing yet. No matter: I already learn that a well-placed pixel is sometimes worth a thousand explanations."),
   ] },
-  { kind: "chapter", kicker: T("2021 · Le premier engagement — suite", "2021 · The First Commitment — cont."), paras: [
-    T("Mon tout premier contrat ne pesait que cent mille francs, et pourtant il m'a bouleversé. Je me sentais important ; je me voyais déjà « le futur Dangoté », promis à un empire. Le rêve n'aura tenu que quatre mois — mais il m'aura appris à rêver grand, puis à me remettre au travail pour de vrai.", "My very first contract was worth a mere hundred thousand francs, and yet it moved me deeply. I felt important; I already saw myself as “the future Dangote,” bound for an empire. The dream lasted only four months — but it taught me to dream big, then to get back to work for real."),
+  { kind: "chapter", kicker: T("2021 · Le premier engagement (suite)", "2021 · The First Commitment (cont.)"), paras: [
+    T("Mon tout premier contrat ne pesait que cent mille francs, et pourtant il m'a bouleversé. Je me sentais important ; je me voyais déjà « le futur Dangoté », promis à un empire. Le rêve n'aura tenu que quatre mois, mais il m'aura appris à rêver grand, puis à me remettre au travail pour de vrai.", "My very first contract was worth a mere hundred thousand francs, and yet it moved me deeply. I felt important; I already saw myself as “the future Dangote,” bound for an empire. The dream lasted only four months, but it taught me to dream big, then to get back to work for real."),
     T("Je n'en ai pas encore conscience, mais je viens de poser la première pierre d'une carrière qui mêlera, sans relâche, exigence technique et souci de l'utilisateur.", "I don't yet know it, but I have just laid the first stone of a career that will relentlessly blend technical rigour with care for the user."),
   ] },
 
@@ -89,48 +89,48 @@ const LEAVES = [
   ] },
 
   { kind: "chapter", chap: 5, kicker: T("2023 · La maturité", "2023 · Coming of Age"), title: T("Qu'on lui confie le critique", "Entrusted With the Critical"), img: "/history/05-second-contrat.webp", caption: T("Deuxième contrat, 2023.", "Second contract, 2023."), paras: [
-    T("Je m'affirme comme ingénieur. Pour France Assist, j'architecture Emilia Cross — un site de rencontre où la relation se noue en visio, sécurisé de bout en bout : streaming vidéo, vérification KYC, paiements et reversements (payouts), contrôle d'accès (RBAC). Rien n'est laissé au hasard.", "I come into my own as an engineer. For France Assist I architect Emilia Cross — a dating site where connections are made over live video, secured end to end: video streaming, KYC verification, payments and payouts, access control (RBAC). Nothing is left to chance."),
+    T("Je m'affirme comme ingénieur. Pour France Assist, j'architecture Emilia Cross, un site de rencontre où la relation se noue en visio, sécurisé de bout en bout : streaming vidéo, vérification KYC, paiements et reversements (payouts), contrôle d'accès (RBAC). Rien n'est laissé au hasard.", "I come into my own as an engineer. For France Assist I architect Emilia Cross, a dating site where connections are made over live video, secured end to end: video streaming, KYC verification, payments and payouts, access control (RBAC). Nothing is left to chance."),
     T("En parallèle, une institution publique me confie un chantier sensible, couvert par la confidentialité. La preuve, s'il en fallait, qu'on me confie désormais l'essentiel.", "In parallel, a public institution entrusts me with a sensitive, confidential project. Proof, if any were needed, that I am now handed what matters most."),
   ] },
 
   { kind: "chapter", chap: 6, kicker: T("2024 · Les alliances", "2024 · Alliances"), title: T("Loin du clavier", "Far From the Keyboard"), img: "/history/06.webp", caption: T("L'équipe, 2024.", "The team, 2024."), paras: [
-    T("Aucune œuvre solide ne se bâtit seul. Je l'ai compris : le meilleur code se pense souvent loin du clavier, entouré des bonnes personnes. Designers, développeurs, chefs de projet — j'apprends à faire équipe autant qu'à faire système.", "No solid work is built alone. I have understood it: the best code is often thought up far from the keyboard, surrounded by the right people. Designers, developers, project leads — I learn to build teams as much as systems."),
+    T("Aucune œuvre solide ne se bâtit seul. Je l'ai compris : le meilleur code se pense souvent loin du clavier, entouré des bonnes personnes. Designers, développeurs, chefs de projet : j'apprends à faire équipe autant qu'à faire système.", "No solid work is built alone. I have understood it: the best code is often thought up far from the keyboard, surrounded by the right people. Designers, developers, project leads: I learn to build teams as much as systems."),
     T("De ces collaborations naît une conviction : la technique n'a de sens que mise au service d'un dessein commun.", "From these collaborations a conviction is born: technology only makes sense in the service of a shared purpose."),
   ] },
 
   { kind: "chapter", chap: 7, kicker: T("2025 · Le tournant", "2025 · The Turning Point"), title: T("Le temps de la synthèse", "The Time of Synthesis"), img: "/history/07-enjoy-trip.webp", caption: T("La récompense, 2025.", "The reward, 2025."), paras: [
-    T("Vient enfin le temps de la synthèse. J'embrasse l'intelligence artificielle et je conçois PaulBot, un assistant capable de raconter mon parcours — celui-là même qui, peut-être, vous a accueilli. Mon portfolio devient une œuvre à part entière, entre système d'exploitation et récit.", "At last comes the time of synthesis. I embrace artificial intelligence and build PaulBot, an assistant able to tell my story — the very one that, perhaps, welcomed you. My portfolio becomes a work in its own right, between operating system and narrative."),
+    T("Vient enfin le temps de la synthèse. J'embrasse l'intelligence artificielle et je conçois PaulBot, un assistant capable de raconter mon parcours, celui-là même qui, peut-être, vous a accueilli. Mon portfolio devient une œuvre à part entière, entre système d'exploitation et récit.", "At last comes the time of synthesis. I embrace artificial intelligence and build PaulBot, an assistant able to tell my story, the very one that, perhaps, welcomed you. My portfolio becomes a work in its own right, between operating system and narrative."),
     T("On ne vit pas que de commits : je m'accorde le repos du bâtisseur, avant de repartir. Car une promesse, chez moi, en appelle toujours une autre.", "One does not live on commits alone: I grant myself the builder's rest, before setting off again. For with me, one promise always calls forth another."),
   ] },
 
   { kind: "chapter", chap: 8, kicker: T("Aujourd'hui", "Today"), title: T("Fidèle à la promesse", "Faithful to the Promise"), paras: [
     T("Aujourd'hui, je suis ingénieur logiciel full-stack : web, mobile, temps réel, intelligence artificielle et DevOps. Cinq années d'expérience, une vingtaine de projets, trois pays. Mais les chiffres disent peu de l'essentiel : la constance.", "Today, I am a full-stack software engineer: web, mobile, real-time, artificial intelligence and DevOps. Five years of experience, some twenty projects, three countries. Yet numbers say little of what matters most: constancy."),
     T("J'ai aussi appris à renoncer. La musique, cette passion qui me faisait vibrer, ne payait ni mes factures ni mes courses ; je l'ai mise de côté pour survivre. Ce n'est pas un adieu, seulement une parenthèse : j'y reviendrai, sous une forme ou une autre.", "I have also learned to let go. Music, that passion which made me vibrate, paid neither my bills nor my groceries; I set it aside to survive. It is not a farewell, only a pause: I will return to it, in one form or another."),
-    T("Mon terrain s'est déplacé, ces derniers temps, vers ce qui rend une intelligence artificielle digne de confiance. D'un côté la recherche d'information — lexicale, sémantique, vectorielle — car un modèle ne vaut que ce qu'on lui donne à lire. De l'autre les garde-fous : ce qu'il ne doit jamais dire, et le code qui l'en empêche quand les mots ne suffisent plus.", "My ground has shifted lately toward what makes an artificial intelligence trustworthy. On one side, information retrieval — lexical, semantic, vector-based — for a model is only worth what you give it to read. On the other, the guardrails: what it must never say, and the code that prevents it when words are no longer enough."),
-    T("Je demeure fidèle à ma promesse première — bâtir ce que les idées promettent — et ouvert à celles et ceux qui ont, eux aussi, quelque chose à construire.", "I remain faithful to my first promise — to build what ideas promise — and open to those who, too, have something to build."),
+    T("Mon terrain s'est déplacé, ces derniers temps, vers ce qui rend une intelligence artificielle digne de confiance. D'un côté la recherche d'information (lexicale, sémantique, vectorielle), car un modèle ne vaut que ce qu'on lui donne à lire. De l'autre les garde-fous : ce qu'il ne doit jamais dire, et le code qui l'en empêche quand les mots ne suffisent plus.", "My ground has shifted lately toward what makes an artificial intelligence trustworthy. On one side, information retrieval (lexical, semantic, vector-based), for a model is only worth what you give it to read. On the other, the guardrails: what it must never say, and the code that prevents it when words are no longer enough."),
+    T("Je demeure fidèle à ma promesse première (bâtir ce que les idées promettent) et ouvert à celles et ceux qui ont, eux aussi, quelque chose à construire.", "I remain faithful to my first promise (to build what ideas promise) and open to those who, too, have something to build."),
   ] },
 
   // ==================== TOME II ====================
   { kind: "part", id: "tome2", roman: T("Tome Deuxième", "Part Two"), title: T("Réalisations & Leçons", "Works & Lessons"), epigraph: T("« Un projet se juge au problème qu'il résout. »", "“A project is judged by the problem it solves.”") },
 
-  { kind: "projects", kicker: T("Réalisations", "Selected Works"), title: T("Des problèmes, des réponses", "Problems, and Answers"), intro: T("Quelques chantiers marquants — des problèmes concrets et leur réponse. Plusieurs (MTN, Moov, Celtiis, Orabank…) ont été menés en tant que développeur au sein de KAMGOKO, en équipe.", "A few notable projects — concrete problems and their answers. Several (MTN, Moov, Celtiis, Orabank…) were delivered as a developer within KAMGOKO, as a team."), projects: [
-    { name: "Emilia Cross", client: "France Assist", href: "https://emiliacross.com/", problem: T("Un site de rencontre où la relation se noue en visio en direct — sécurisé, monétisé et scalable.", "A dating site where connections are made over live video — secure, monetized and scalable."), solution: T("Architecture NestJS multi-services + serveur WebSocket dédié, streaming vidéo, KYC, paiements & reversements (payouts), crédits, RBAC & 2FA, supervision.", "Multi-service NestJS + dedicated WebSocket server, video streaming, KYC, payments & payouts, credits, RBAC & 2FA, monitoring.") },
+  { kind: "projects", kicker: T("Réalisations", "Selected Works"), title: T("Des problèmes, des réponses", "Problems, and Answers"), intro: T("Quelques chantiers marquants : des problèmes concrets et leur réponse. Plusieurs (MTN, Moov, Celtiis, Orabank…) ont été menés en tant que développeur au sein de KAMGOKO, en équipe.", "A few notable projects: concrete problems and their answers. Several (MTN, Moov, Celtiis, Orabank…) were delivered as a developer within KAMGOKO, as a team."), projects: [
+    { name: "Emilia Cross", client: "France Assist", href: "https://emiliacross.com/", problem: T("Un site de rencontre où la relation se noue en visio en direct : sécurisé, monétisé et scalable.", "A dating site where connections are made over live video: secure, monetized and scalable."), solution: T("Architecture NestJS multi-services + serveur WebSocket dédié, streaming vidéo, KYC, paiements & reversements (payouts), crédits, RBAC & 2FA, supervision.", "Multi-service NestJS + dedicated WebSocket server, video streaming, KYC, payments & payouts, credits, RBAC & 2FA, monitoring.") },
     { name: "MyMTN Selfcare", client: "MTN Bénin · via KAMGOKO", href: "https://my.mtn.bj/", problem: T("Des milliers d'abonnés doivent gérer forfaits et compte sans passer par le support.", "Thousands of subscribers need to manage plans and account without going through support."), solution: T("Application SPA Vue.js/Nuxt, intégration d'APIs REST, gestion d'état avancée et optimisation du rendu.", "Vue.js/Nuxt SPA, REST API integration, advanced state management and rendering optimization.") },
   ] },
 
-  { kind: "projects", kicker: T("Réalisations — suite", "Selected Works — cont."), title: T("… et quelques autres", "… and a few more"), projects: [
-    { name: T("Sites corporate MTN", "MTN corporate sites"), client: "MTN · via KAMGOKO", href: "https://www.mtn.bj/", problem: T("Offrir une présence corporate multilingue, rapide et bien référencée pour deux opérateurs.", "Deliver a fast, well-ranked, multilingual corporate presence for two operators."), solution: T("Thèmes & plugins WordPress sur mesure, contenu multilingue, optimisation performances et SEO.", "Custom WordPress themes & plugins, multilingual content, performance and SEO optimization.") },
-    { name: T("PaulBot & le portfolio", "PaulBot & the portfolio"), client: T("Projet personnel", "Personal project"), href: "https://paulzannou.com", problem: T("Prouver des compétences autrement qu'avec une liste — et laisser le visiteur interroger le profil.", "Prove skills otherwise than with a list — and let the visitor question the profile."), solution: T("Portfolio « OS dans le navigateur » (GSAP) + assistant IA en streaming (NestJS, LLM/SSE). Recherche hybride BM25 + vecteurs sur un corpus généré depuis une source unique, garde-fous anti-injection éprouvés par une suite d'attaques, captcha open-source, export PDF.", "In-browser “OS” portfolio (GSAP) + streaming AI assistant (NestJS, LLM/SSE). Hybrid BM25 + vector retrieval over a corpus generated from a single source of truth, prompt-injection guardrails proven by an attack suite, open-source captcha, PDF export.") },
-  ], ndaNote: T("D'autres missions — pour Celtiis, Orabank et une institution publique (CCIB) — restent couvertes par la confidentialité.", "Other engagements — for Celtiis, Orabank and a public institution (CCIB) — remain under confidentiality.") },
+  { kind: "projects", kicker: T("Réalisations (suite)", "Selected Works (cont.)"), title: T("… et quelques autres", "… and a few more"), projects: [
+    { name: T("Sites corporate MTN", "MTN corporate sites"), client: "MTN · via KAMGOKO", href: "https://www.mtn.bj/", problem: T("Offrir une présence corporate multilingue, rapide et bien référencée pour deux opérateurs.", "Deliver a fast, well-ranked, multilingual corporate presence for two operators."), solution: T("Thèmes & plugins WordPress sur mesure, contenu multilingue, optimisation performances et SEO.", "Custom WordPress themes & plugins, multilingual content, performance and SEO optimization."), support: T("mtn.bj, réalisé en 2022, a été maintenu jusqu'au 25 octobre 2026 ; le portail fournisseurs (mtn.bj/fournisseurs), réalisé en 2022, jusqu'au 30 novembre 2026. Ils ne sont plus maintenus depuis.", "mtn.bj, built in 2022, was maintained until October 25, 2026; the supplier portal (mtn.bj/fournisseurs), built in 2022, until November 30, 2026. Neither is maintained any longer.") },
+    { name: T("PaulBot & le portfolio", "PaulBot & the portfolio"), client: T("Projet personnel", "Personal project"), href: "https://paulzannou.com", problem: T("Prouver des compétences autrement qu'avec une liste, et laisser le visiteur interroger le profil.", "Prove skills otherwise than with a list, and let the visitor question the profile."), solution: T("Portfolio « OS dans le navigateur » (GSAP) + assistant IA en streaming (NestJS, LLM/SSE). Recherche hybride BM25 + vecteurs sur un corpus généré depuis une source unique, garde-fous anti-injection éprouvés par une suite d'attaques, captcha open-source, export PDF.", "In-browser “OS” portfolio (GSAP) + streaming AI assistant (NestJS, LLM/SSE). Hybrid BM25 + vector retrieval over a corpus generated from a single source of truth, prompt-injection guardrails proven by an attack suite, open-source captcha, PDF export.") },
+  ], ndaNote: T("D'autres missions restent couvertes par la confidentialité : pour Celtiis et Orabank, et pour une institution publique (CCIB), pour laquelle j'ai développé une application desktop de gestion des factures.", "Other engagements remain under confidentiality: for Celtiis and Orabank, and for a public institution (CCIB), for which I built a desktop invoice-management application.") },
 
-  { kind: "lessons", kicker: T("Leçons", "Lessons"), title: T("Ce que j'aurais aimé qu'on me dise", "What I Wish I'd Been Told"), intro: T("À qui débute, neuf convictions gagnées sur le terrain — bien plus utiles qu'une liste de technologies.", "For anyone starting out, nine convictions earned in the field — far more useful than a list of technologies."), items: [
+  { kind: "lessons", kicker: T("Leçons", "Lessons"), title: T("Ce que j'aurais aimé qu'on me dise", "What I Wish I'd Been Told"), intro: T("À qui débute, neuf convictions gagnées sur le terrain, bien plus utiles qu'une liste de technologies.", "For anyone starting out, nine convictions earned in the field, far more useful than a list of technologies."), items: [
     { h: T("Livrer vaut mieux que peaufiner sans fin", "Shipping beats endless polishing"), t: T("Un code parfait jamais livré ne vaut rien. Fais fonctionner, puis améliore.", "Perfect code never shipped is worth nothing. Make it work, then improve it.") },
     { h: T("Lis la documentation d'abord", "Read the docs first"), t: T("La plupart des réponses y sont déjà. Chercher soi-même forge l'autonomie.", "Most answers are already there. Searching yourself forges autonomy.") },
     { h: T("La fiabilité est une promesse", "Reliability is a promise"), t: T("Chaque déploiement est un engagement envers l'utilisateur. Teste, surveille, préviens.", "Every deploy is a commitment to the user. Test, monitor, anticipate.") },
     { h: T("Apprends à déboguer avec méthode", "Learn to debug methodically"), t: T("Reproduis, isole, formule une hypothèse, vérifie. Le hasard n'est pas une stratégie.", "Reproduce, isolate, hypothesize, verify. Chance is not a strategy.") },
   ] },
 
-  { kind: "lessons", kicker: T("Leçons — suite", "Lessons — cont."), title: T("… et encore cinq", "… and five more"), items: [
+  { kind: "lessons", kicker: T("Leçons (suite)", "Lessons (cont.)"), title: T("… et encore cinq", "… and five more"), items: [
     { h: T("Une métrique au plafond ne prouve rien", "A metric at its ceiling proves nothing"), t: T("Tant qu'elle affiche 100 %, elle cache autant qu'elle rassure. Mesure plus sévèrement avant de régler quoi que ce soit.", "As long as it shows 100%, it hides as much as it reassures. Measure more strictly before tuning anything.") },
     { h: T("Le code se lit plus qu'il ne s'écrit", "Code is read more than written"), t: T("Nomme clairement, garde simple. Ton futur toi te remerciera.", "Name clearly, keep it simple. Your future self will thank you.") },
     { h: T("La sécurité dès la première ligne", "Security from the first line"), t: T("RBAC, validation, secrets hors du code : ça ne se rajoute pas à la fin.", "RBAC, validation, secrets out of the code: it is not bolted on at the end.") },
@@ -141,10 +141,10 @@ const LEAVES = [
   // ==================== TOME III ====================
   { kind: "part", id: "tome3", roman: T("Tome Troisième", "Part Three"), title: T("Le Cabinet de Lecture", "The Reading Room"), epigraph: T("« Un bâtisseur se nourrit aussi des pages qu'il n'a pas écrites. »", "“A builder feeds too on pages he did not write.”") },
 
-  { kind: "shelf", kicker: T("Mes lectures", "My Shelf"), title: T("Ce qui me nourrit", "What Feeds Me"), intro: T("Je suis lecteur avant d'être codeur. Quelques ouvrages qui m'accompagnent — techniques ou non.", "I am a reader before I am a coder. A few works that accompany me — technical or not."), books: [
-    { title: "L'IA consciente n'est plus une utopie", author: "Jérôme Béranger", why: T("« Il est encore temps de s'y préparer » — l'éthique et l'avenir de l'IA.", "“There is still time to prepare” — the ethics and future of AI.") },
+  { kind: "shelf", kicker: T("Mes lectures", "My Shelf"), title: T("Ce qui me nourrit", "What Feeds Me"), intro: T("Je suis lecteur avant d'être codeur. Quelques ouvrages qui m'accompagnent, techniques ou non.", "I am a reader before I am a coder. A few works that accompany me, technical or not."), books: [
+    { title: "L'IA consciente n'est plus une utopie", author: "Jérôme Béranger", why: T("« Il est encore temps de s'y préparer » : l'éthique et l'avenir de l'IA.", "“There is still time to prepare”: the ethics and future of AI.") },
     { title: "UX Design et ergonomie des interfaces (7ᵉ éd.)", author: "Jean-François Nogier", why: T("Concevoir des interfaces vraiment au service de l'utilisateur.", "Designing interfaces that truly serve the user.") },
-    { title: "Vue.js — Applications web modernes", author: "Yoann Gauchard", why: T("Le framework progressif, exploré en profondeur.", "The progressive framework, explored in depth.") },
+    { title: "Vue.js : Applications web modernes", author: "Yoann Gauchard", why: T("Le framework progressif, exploré en profondeur.", "The progressive framework, explored in depth.") },
   ] },
 
   // ---- Colophon / contact ----
@@ -190,10 +190,10 @@ function Leaf({ c, lang, tr, jumpTo, toc }) {
         <span className={styles.kicker}>{lang === "fr" ? "L'auteur" : "The Author"}</span>
         <h2 className={styles.chapTitle}>Paul Mèdédji Zannou</h2>
         <p className={styles.authorBlurb}>{lang === "fr"
-          ? "Ingénieur logiciel full-stack, alias Luap Dever, basé à Cotonou (Bénin). Je bâtis des applications web, mobiles et temps réel — et je crois qu'une idée ne vaut que bâtie."
-          : "Full-stack software engineer, aka Luap Dever, based in Cotonou (Benin). I build web, mobile and real-time applications — and I believe an idea is only worth as much as it is built."}</p>
+          ? "Ingénieur logiciel full-stack, alias Luap Dever, basé à Cotonou (Bénin). Je bâtis des applications web, mobiles et temps réel, et je crois qu'une idée ne vaut que bâtie."
+          : "Full-stack software engineer, aka Luap Dever, based in Cotonou (Benin). I build web, mobile and real-time applications, and I believe an idea is only worth as much as it is built."}</p>
         <div className={styles.edLines}>
-          <p>« {lang === "fr" ? "Ce que les idées promettent" : "What Ideas Promise"} » — {lang === "fr" ? "première édition" : "first edition"}.</p>
+          <p>« {lang === "fr" ? "Ce que les idées promettent" : "What Ideas Promise"} », {lang === "fr" ? "première édition" : "first edition"}.</p>
           <p>{lang === "fr" ? "Composé en Cormorant Garamond." : "Set in Cormorant Garamond."}</p>
           <p>© 2026 Paul Mèdédji Zannou. {lang === "fr" ? "Tous droits réservés." : "All rights reserved."}</p>
           <p>{lang === "fr" ? "Achevé le 30 juin 2026, à Cotonou, Bénin." : "Completed on 30 June 2026, in Cotonou, Benin."}</p>
@@ -253,8 +253,9 @@ function Leaf({ c, lang, tr, jumpTo, toc }) {
         {c.projects.map((p, i) => (
           <div key={i} className={styles.proj}>
             <h3 className={styles.projName}>{tr(p.name)} <span>· {tr(p.client)}</span></h3>
-            <p className={styles.projLine}><b>{lang === "fr" ? "Problème" : "Problem"} — </b>{tr(p.problem)}</p>
-            <p className={styles.projLine}><b>{lang === "fr" ? "Réponse" : "Answer"} — </b>{tr(p.solution)}</p>
+            <p className={styles.projLine}><b>{lang === "fr" ? "Problème : " : "Problem: "}</b>{tr(p.problem)}</p>
+            <p className={styles.projLine}><b>{lang === "fr" ? "Réponse : " : "Answer: "}</b>{tr(p.solution)}</p>
+            {p.support && <p className={styles.projLine}><b>Maintenance : </b>{tr(p.support)}</p>}
             <a className={styles.projLink} href={p.href} target="_blank" rel="noopener noreferrer">{p.href.replace(/^https?:\/\//, "").replace(/\/$/, "")} ↗</a>
           </div>
         ))}
@@ -290,7 +291,7 @@ function Leaf({ c, lang, tr, jumpTo, toc }) {
               <span className={styles.bookSpine} aria-hidden="true" />
               <div>
                 <span className={styles.bookTitle}>{b.title}</span>
-                <span className={styles.bookAuthor}> — {b.author}</span>
+                <span className={styles.bookAuthor}>, {b.author}</span>
                 <p className={styles.bookWhy}>{tr(b.why)}</p>
               </div>
             </li>
@@ -313,7 +314,7 @@ function Leaf({ c, lang, tr, jumpTo, toc }) {
             </a>
           ))}
         </div>
-        <p className={styles.finis}>{lang === "fr" ? "— fin —" : "— the end —"}</p>
+        <p className={styles.finis}>{lang === "fr" ? "· fin ·" : "· the end ·"}</p>
       </div>
     );
   }
@@ -420,8 +421,8 @@ function Book() {
   const folioNum = (turning ? turning.to : page) + 1;
 
   const title = lang === "fr"
-    ? "Paul Mèdédji Zannou — Biographie · « Ce que les idées promettent »"
-    : "Paul Mèdédji Zannou — Biography · “What Ideas Promise”";
+    ? "Paul Mèdédji Zannou | Biographie · « Ce que les idées promettent »"
+    : "Paul Mèdédji Zannou | Biography · “What Ideas Promise”";
   const desc = lang === "fr"
     ? "La biographie de Paul Mèdédji Zannou (Luap Dever), ingénieur logiciel full-stack : parcours, réalisations et réflexions, racontés comme un livre."
     : "The biography of Paul Mèdédji Zannou (Luap Dever), full-stack software engineer: journey, works and reflections, told as a book.";

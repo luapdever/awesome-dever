@@ -37,7 +37,7 @@ export const SHOP_SERVICES = [
   {
     id: "mobile", icon: "phone",
     title: L("Flutter mobile app", "App mobile Flutter"),
-    tagline: L("Android · iOS · PWA — one codebase.", "Android · iOS · PWA — une seule base de code."),
+    tagline: L("Android · iOS · PWA: one codebase.", "Android · iOS · PWA : une seule base de code."),
     desc: L("Native-feel apps for Android, iOS and installable web (PWA).", "Des apps fluides pour Android, iOS et web installable (PWA)."),
     questions: [
       { q: L("Platforms?", "Plateformes ?"), opts: [L("Android", "Android"), L("iOS", "iOS"), L("Both", "Les deux"), L("+ PWA", "+ PWA")] },
@@ -64,7 +64,7 @@ export const SHOP_SERVICES = [
     id: "whatsapp", icon: "chat",
     title: L("WhatsApp marketing & automation", "Marketing & automatisation WhatsApp"),
     tagline: L("Auto replies, catalog, follow-ups, AI campaigns.", "Réponses, catalogue, relances, campagnes IA."),
-    desc: L("Sell and reply automatically on WhatsApp — never miss a client.", "Vendez et répondez automatiquement sur WhatsApp — ne ratez plus un client."),
+    desc: L("Sell and reply automatically on WhatsApp, and never miss a client.", "Vendez et répondez automatiquement sur WhatsApp, et ne ratez plus un client."),
     questions: [
       { q: L("Goal?", "Objectif ?"), opts: [L("Sales", "Ventes"), L("Support", "Support"), L("Follow-ups", "Relances"), L("Catalog", "Catalogue")] },
       { q: L("WhatsApp Business number ready?", "Numéro WhatsApp Business en place ?"), opts: [L("Yes", "Oui"), L("No", "Non")] },

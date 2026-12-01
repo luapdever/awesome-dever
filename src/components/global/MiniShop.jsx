@@ -14,7 +14,7 @@ const T = {
     kicker: "Mini-shop", heading: "Commander un service",
     lead: "Choisis un service, réponds (si tu veux) à 5 questions rapides, et laisse tes coordonnées. Paul reçoit tout par email et revient vers toi.",
     order: "Commander", quiz: "Questionnaire", optional: "optionnel",
-    quizHint: "Ça aide à cadrer — tu peux tout laisser vide.",
+    quizHint: "Ça aide à cadrer. Tu peux tout laisser vide.",
     yourInfo: "Tes coordonnées", namePh: "Ton nom", emailPh: "ton@email.com",
     phonePh: "Téléphone / WhatsApp (optionnel)", msgPh: "Un mot sur ton besoin (optionnel)…",
     typeHere: "Ta réponse…",
@@ -23,13 +23,13 @@ const T = {
     close: "Fermer", another: "Commander autre chose",
     errRate: "Trop de demandes, réessaie dans quelques minutes.",
     err: "Envoi impossible pour le moment, réessaie plus tard.",
-    altcha: "Protégé par ALTCHA — anti-spam, aucune donnée envoyée à un tiers.",
+    altcha: "Protégé par ALTCHA : anti-spam, aucune donnée envoyée à un tiers.",
   },
   en: {
     kicker: "Mini-shop", heading: "Order a service",
     lead: "Pick a service, answer 5 quick questions (optional), and leave your details. Paul gets everything by email and gets back to you.",
     order: "Order", quiz: "Questionnaire", optional: "optional",
-    quizHint: "It helps scope things — you can leave it all blank.",
+    quizHint: "It helps scope things. You can leave it all blank.",
     yourInfo: "Your details", namePh: "Your name", emailPh: "you@email.com",
     phonePh: "Phone / WhatsApp (optional)", msgPh: "A word about your need (optional)…",
     typeHere: "Your answer…",
@@ -38,7 +38,7 @@ const T = {
     close: "Close", another: "Order something else",
     errRate: "Too many requests, try again in a few minutes.",
     err: "Couldn't send right now, please try again later.",
-    altcha: "Protected by ALTCHA — anti-spam, no data sent to any third party.",
+    altcha: "Protected by ALTCHA: anti-spam, no data sent to any third party.",
   },
 };
 
@@ -113,7 +113,7 @@ export default function MiniShop({ lang = "fr" }) {
 
       <div className={styles.grid}>
         {SHOP_SERVICES.map((s) => (
-          <button key={s.id} type="button" className={styles.card} onClick={() => open(s.id)} aria-label={`${t.order} — ${tx(s.title, lang)}`}>
+          <button key={s.id} type="button" className={styles.card} onClick={() => open(s.id)} aria-label={`${t.order}, ${tx(s.title, lang)}`}>
             <span className={styles.media}>
               {s.image && <img src={s.image} alt={tx(s.title, lang)} loading="lazy" />}
             </span>

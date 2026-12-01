@@ -44,6 +44,7 @@
 .properties .tagStatus.s_Live { background: rgba(46,204,113,0.18); border-color: rgba(46,204,113,0.4); color: #8ff0b5; }
 .properties .tagStatus.s_Demo { background: rgba(255,165,0,0.16); border-color: rgba(255,165,0,0.4); color: var(--color-accent-soft); }
 .properties .tagStatus.s_Training { background: rgba(56,189,248,0.16); border-color: rgba(56,189,248,0.4); color: #8fd6ff; }
+.properties .tagStatus.s_Ended { background: rgba(255,255,255,0.08); border-color: rgba(255,255,255,0.25); color: #c9c9d6; }
 .properties .chips { display: flex; flex-wrap: wrap; gap: 5px; }
 .properties .chip {
     font-size: 0.68rem; font-weight: 600; color: #e7e3ff;

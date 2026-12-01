@@ -46,7 +46,7 @@ export function clientAnswer(intent, lang) {
   const F = PAUL_FACTS;
   switch (intent) {
     case "who":
-      return { content: S("Je suis PaulBot, l'assistant du portfolio de Paul — je réponds sur son parcours, ses compétences et ses projets, et je peux t'emmener sur la bonne page.", "I'm PaulBot, Paul's portfolio assistant — I answer about his background, skills and projects, and can take you to the right page.") };
+      return { content: S("Je suis PaulBot, l'assistant du portfolio de Paul. Je réponds sur son parcours, ses compétences et ses projets, et je peux t'emmener sur la bonne page.", "I'm PaulBot, Paul's portfolio assistant. I answer about his background, skills and projects, and can take you to the right page.") };
     case "email":
       return { content: S("Pour joindre Paul par email :", "Reach Paul by email:"), widget: { type: "info", rows: [{ label: "Email", value: F.email, href: `mailto:${F.email}` }] } };
     case "phone":
@@ -75,7 +75,7 @@ export function clientAnswer(intent, lang) {
     case "timeline":
       return { content: S("Son parcours en un coup d'œil :", "His journey at a glance:"), widget: { type: "timeline", items: careerTimeline(lang) } };
     case "tour":
-      return { content: S("C'est parti pour un mini-tour guidé — je t'emmène section par section :", "Let's take a quick guided tour — I'll walk you through it:"), widget: { type: "tour" } };
+      return { content: S("C'est parti pour un mini-tour guidé ! Je t'emmène section par section :", "Let's take a quick guided tour! I'll walk you through it:"), widget: { type: "tour" } };
     default:
       return { content: "" };
   }
@@ -124,9 +124,9 @@ export function smalltalkReply(kind, lang, name) {
   const FR = {
     greet: [
       `Salut${n ? ` ${n}` : ""} 👋 Ravi de te parler ! Tu veux que je te parle du parcours de Paul, de ses compétences ou de ses projets ?`,
-      `Hey${n ? ` ${n}` : ""} 😊 Je suis là. Curieux de quoi — parcours, compétences, projets ou dispo ?`,
+      `Hey${n ? ` ${n}` : ""} 😊 Je suis là. Curieux de quoi : parcours, compétences, projets ou dispo ?`,
       `Coucou${n ? ` ${n}` : ""} 👋 Dis-moi ce qui t'amène : je peux te parler de Paul ou te guider sur le site.`,
-      `Bonjour${n ? ` ${n}` : ""} 🙂 On commence par quoi — ses compétences, ses projets, ou sa disponibilité ?`,
+      `Bonjour${n ? ` ${n}` : ""} 🙂 On commence par quoi : ses compétences, ses projets, ou sa disponibilité ?`,
     ],
     thanks: [
       "De rien ! 🙌 Besoin d'autre chose sur Paul ?",
@@ -149,9 +149,9 @@ export function smalltalkReply(kind, lang, name) {
   const EN = {
     greet: [
       `Hi${n ? ` ${n}` : ""} 👋 Nice to chat! Want to hear about Paul's background, skills or projects?`,
-      `Hey${n ? ` ${n}` : ""} 😊 I'm here. Curious about what — background, skills, projects or availability?`,
+      `Hey${n ? ` ${n}` : ""} 😊 I'm here. Curious about what: background, skills, projects or availability?`,
       `Hello${n ? ` ${n}` : ""} 👋 Tell me what brings you: I can talk about Paul or guide you around.`,
-      `Hi${n ? ` ${n}` : ""} 🙂 Where do we start — his skills, his projects, or his availability?`,
+      `Hi${n ? ` ${n}` : ""} 🙂 Where do we start: his skills, his projects, or his availability?`,
     ],
     thanks: [
       "You're welcome! 🙌 Anything else about Paul?",

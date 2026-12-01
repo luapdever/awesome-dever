@@ -70,7 +70,7 @@ function WelcomeContent() {
       </div>
 
       <div className={styles.footerRow}>
-        <span className={styles.sign}>— {OS.author}</span>
+        <span className={styles.sign}>{OS.author}</span>
         <div className={styles.socials}>
           {socialMedias.map((social, index) => (
             <a key={"Social " + index} href={social.link} target="_blank" rel="noreferrer" title={social.link}>

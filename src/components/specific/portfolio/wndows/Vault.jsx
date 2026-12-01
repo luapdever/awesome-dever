@@ -32,7 +32,7 @@ function Vault() {
               <img className={styles.lock} src="/icons/ph/eye-slash__ffffff.svg" alt="Hidden"  loading="lazy" decoding="async"/>
               <h2>{p.company || p.name}</h2>
               {p.tag && <span className={styles.tag}>{tx(p.tag, lang)}</span>}
-              {p.role && <div className={styles.vRow}>{t.lblRole}&nbsp;: <b>{tx(p.role, lang)}</b> · {p.year}</div>}
+              {p.role && <div className={styles.vRow}>{t.lblRole}&nbsp;: <b>{tx(p.role, lang)}</b>{p.year && ` · ${p.year}`}</div>}
               <span className={`${styles.status} ${styles[p.status]}`}>{statusLabel(p.status)}</span>
               {p.desc && <p className={styles.desc}>{tx(p.desc, lang)}</p>}
               {p.stack?.length > 0 && (
@@ -44,7 +44,7 @@ function Vault() {
               )}
               <div className={styles.ndaNote}>
                 <img src="/icons/ph/lock-simple__ffc25c.svg" alt="" width={13} height={13}  loading="lazy" decoding="async"/>
-                {t.enConfidential} — {t.enHiddenSub}
+                {t.enConfidential} · {t.enHiddenSub}
               </div>
             </div>
           ) : (
@@ -53,7 +53,8 @@ function Vault() {
               <h2>{p.name}</h2>
               <span className={styles.tag}>{tx(p.tag, lang)}</span>
               <div className={styles.vRow}>{t.lblClient}&nbsp;: <b>{p.client}</b></div>
-              {p.role && <div className={styles.vRow}>{t.lblRole}&nbsp;: <b>{tx(p.role, lang)}</b> · {p.year}</div>}
+              {p.role && <div className={styles.vRow}>{t.lblRole}&nbsp;: <b>{tx(p.role, lang)}</b>{p.year && ` · ${p.year}`}</div>}
+              {p.support && <div className={styles.vRow}>{t.lblSupport}&nbsp;: <b>{tx(p.support, lang)}</b></div>}
               <span className={`${styles.status} ${styles[p.status]}`}>{statusLabel(p.status)}</span>
               <p className={styles.desc}>{tx(p.desc, lang)}</p>
               {p.stack?.length > 0 && (

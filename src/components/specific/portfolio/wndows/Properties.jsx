@@ -37,6 +37,7 @@ function Properties({ props }) {
       <Row label={t.lblClient}>{p.client}</Row>
       <Row label={t.lblTeam}>{p.team}</Row>
       <Row label={t.lblYear}>{p.year}</Row>
+      <Row label={t.lblSupport}>{tx(p.support, lang)}</Row>
       <Row label={t.lblCreated}>{p.createdAt}</Row>
       <Row label={t.lblAdded}>{p.addedAt}</Row>
       <Row label={t.lblMadeWith}>{p.technos}</Row>

@@ -1,8 +1,9 @@
 {
   "ui": {
     "profil": "Profil",
-    "exp": "Expériences professionnelles",
+    "exp": "Parcours professionnel",
     "projets": "Projets phares",
+    "others": "Autres réalisations",
     "tech": "Compétences techniques",
     "soft": "Compétences transversales",
     "contact": "Contact",
@@ -13,7 +14,7 @@
     "client": "Client",
     "privateProj": "Projet privé (institutionnel)",
     "confidential": "Projet confidentiel",
-    "ndaNote": "Détails masqués — accord de confidentialité (NDA)",
+    "ndaNote": "Détails masqués, accord de confidentialité (NDA)",
     "exportPdf": "Exporter en PDF",
     "profilLabel": "Profil",
     "langLabel": "Langue",
@@ -43,34 +44,166 @@
   ],
   "experiences": [
     {
+      "role": "Ingénieur Full-Stack & Realtime",
+      "org": "France Assist",
+      "period": "2024 – Présent",
+      "note": "Collaboration à distance : conception, développement, déploiement et maintenance des applications de l'entreprise",
+      "bullets": [
+        {
+          "v": [
+            "fullstack",
+            "frontend",
+            "backend",
+            "devops"
+          ],
+          "t": "Emilia Cross (app de rencontre en visio) : architecture et développement du backend NestJS (API multi-services et serveur WebSocket dédié) et des clients Flutter (mobile et PWA) ; visio Agora facturée à la minute par crédits, paiements et reversements Stripe, KYC, RBAC et 2FA."
+        },
+        {
+          "v": [
+            "frontend"
+          ],
+          "t": "Interfaces Flutter d'Emilia Cross (mobile et PWA) : appels vidéo, messagerie temps réel, deep links et 8 langues ; back-office Nuxt (Vue.js, Pinia, Tailwind, Chart.js) avec formulaires validés et internationalisation."
+        },
+        {
+          "v": [
+            "backend"
+          ],
+          "t": "Logique métier temps réel : décompte des crédits à intervalles réguliers pendant l'appel après une période gratuite, coupure sans crédit, webhooks Stripe, notifications push (FCM), SMS (Twilio, Vonage) et e-mails (Brevo)."
+        },
+        {
+          "v": [
+            "fullstack",
+            "frontend",
+            "backend"
+          ],
+          "t": "Back-office d'administration : modération des profils et des KYC, tickets de support, parrainage par deep links et tableaux de bord KPI par influenceur."
+        },
+        {
+          "v": [
+            "fullstack",
+            "backend",
+            "devops"
+          ],
+          "t": "Mise en production et exploitation : Docker Compose, Nginx et Let's Encrypt, CI GitLab, suivi des erreurs (GlitchTip) et disponibilité (Uptime Kuma) ; maintenance évolutive et corrective des applications en production."
+        },
+        {
+          "v": [
+            "fullstack",
+            "frontend",
+            "backend"
+          ],
+          "t": "ANAFRA (2026) : plateforme de création de sociétés américaines conçue, développée et déployée seul : microservices NestJS reliés par NATS, Prisma/PostgreSQL, Stripe, espace client et back-office Next.js."
+        },
+        {
+          "v": [
+            "devops"
+          ],
+          "t": "ANAFRA (2026) : infrastructure conçue et opérée seul : Docker et Traefik, secrets chiffrés (SOPS), sauvegardes chiffrées (restic), supervision Prometheus, Grafana, Loki et cAdvisor, CI GitLab avec registre d'images."
+        },
+        {
+          "v": [
+            "fullstack",
+            "frontend",
+            "backend"
+          ],
+          "t": "Anaya Live Agency (2026) : site bilingue d'une agence TikTok LIVE, serveur Express sécurisé et formulaire de candidature connecté à HubSpot."
+        }
+      ]
+    },
+    {
       "role": "Ingénieur Logiciel Full-Stack",
       "org": "KAMGOKO Technologies",
       "period": "Janvier 2022 – Présent",
-      "note": "Prestations web pour grands comptes (télécoms, médias, banque) — MTN, Moov, Celtiis, Orabank",
+      "note": "Studio digital éditeur d'OMNIQA : réalisations pour de grands comptes télécoms (MTN, Moov, Celtiis) et bancaires (Orabank)",
       "bullets": [
-        "2026 · Celtiis (via KAMGOKO) — Développement web pour un opérateur télécom.",
-        "2022 – 2025 · MTN & Moov — Sites corporate MTN Bénin, MTN Congo et Moov Africa Togo, application Selfcare MyMTN (Vue.js) et page d'activation MonRouteur : thèmes/plugins WordPress sur mesure, intégration d'APIs RESTful et optimisation des performances."
+        {
+          "v": [
+            "fullstack",
+            "frontend"
+          ],
+          "t": "MTN Bénin : développement frontend du Selfcare MyMTN (SPA Vue.js : forfaits, achats, compte, recherche sémantique dans la FAQ), du portail SSO Y'ello Connect, de la page d'activation MonRouteur et de l'outil de tickets Y'ello Tickets."
+        },
+        {
+          "v": [
+            "backend",
+            "devops"
+          ],
+          "t": "MTN Bénin : contribution au Selfcare MyMTN, au portail SSO Y'ello Connect, à l'outil de tickets Y'ello Tickets et à la page d'activation MonRouteur."
+        },
+        {
+          "v": [
+            "fullstack",
+            "frontend",
+            "backend",
+            "devops"
+          ],
+          "t": "Sites WordPress sur mesure (thèmes, plugins, multilingue, performance, SEO) : mtn.bj, réalisé en 2022 et maintenu jusqu'au 25 octobre 2026 ; le portail fournisseurs, réalisé en 2022 et maintenu jusqu'au 30 novembre 2026 ; la marketplace Y'ello Market (WooCommerce) ; le site corporate de MTN Congo ; le site corporate de Moov Africa Togo (moov-africa.tg), également sous WordPress."
+        },
+        {
+          "v": [
+            "fullstack",
+            "frontend",
+            "backend"
+          ],
+          "t": "Intégration des APIs REST de MTN, gestion d'état et optimisation du rendu pour une audience de plus d'un million d'abonnés."
+        },
+        {
+          "v": [
+            "devops"
+          ],
+          "t": "MonRouteur : page d'activation servie par Nginx, mise en ligne et exploitation."
+        },
+        {
+          "v": [
+            "fullstack",
+            "frontend",
+            "backend",
+            "devops"
+          ],
+          "t": "OMNIQA (omniqa.io), plateforme de relation client éditée par KAMGOKO : développement et support. Elle réunit les demandes clients reçues par WhatsApp, chat, e-mail et téléphone dans une file unique, avec dossiers, routage par équipe, base de connaissances et indicateurs qualité."
+        },
+        {
+          "v": [
+            "fullstack",
+            "frontend",
+            "backend"
+          ],
+          "t": "SmartClass (smartclass.one), plateforme e-learning francophone d'ETERNITY CO : site WordPress avec catalogue de formations certifiantes, événements, vente de cours par les formateurs et paiement mobile money."
+        },
+        {
+          "v": [
+            "fullstack",
+            "frontend",
+            "backend",
+            "devops"
+          ],
+          "t": "Celtiis Bénin (SBIN), 2026 : quatre sites publics (grand public, Business, Club Presse, Mon compte) ; le détail des travaux est couvert par un NDA."
+        },
+        {
+          "v": [
+            "fullstack",
+            "backend",
+            "devops"
+          ],
+          "t": "Responsable de l'environnement Jenkins : pipelines CI/CD de build, de test et de déploiement des projets du studio."
+        }
       ]
     },
     {
-      "role": "Ingénieur Full-Stack & Realtime",
-      "org": "France Assist",
-      "period": "2024 – 2025",
-      "note": "Collaboration — Emilia Cross, application (Flutter + PWA) de rencontre en visio",
-      "bullets": [
-        "Conception de bout en bout d'Emilia Cross — clients Flutter (app mobile + PWA) et backend NestJS (API multi-services + serveur WebSocket dédié) : streaming vidéo, KYC, paiements & payouts.",
-        "Facturation à la minute par système de crédits, paiements Stripe, vérification KYC, contrôle d'accès (RBAC granulaire, endpoints gatés par permission) et 2FA.",
-        "Système de parrainage (deep links natif & PWA) et back-office BI (Vue.js) : KPIs par influenceur (filleuls, inscriptions 30/7 j, comptes actifs, KYC) calculés en un seul query d'agrégats SQL (clauses FILTER), à projection sûre.",
-        "Intégration vidéo Agora RTC, notifications Firebase, stockage Google Cloud et supervision applicative."
-      ]
-    },
-    {
-      "role": "Développeur Backend",
-      "org": "CCIB — Chambre de Commerce et d'Industrie du Bénin",
+      "role": "Développeur d'applications desktop",
+      "org": "CCIB (Chambre de Commerce et d'Industrie du Bénin)",
       "period": "2022 – 2023",
       "note": "Prestation pour une institution publique",
       "bullets": [
-        "Développement backend d'une application web pour une institution publique."
+        {
+          "v": [
+            "fullstack",
+            "frontend",
+            "backend",
+            "devops"
+          ],
+          "t": "Développement d'une application desktop de gestion des factures pour l'institution ; les autres détails du projet sont couverts par un NDA."
+        }
       ]
     },
     {
@@ -79,111 +212,61 @@
       "period": "Oct. 2021 – Déc. 2021",
       "note": "",
       "bullets": [
-        "Consolidation des bases en PHP, Vue.js et Nuxt.js : interfaces réactives, composants réutilisables, optimisation Webpack et collaboration Agile.",
-        "Tout premiers pas en Node.js — encore en apprentissage."
+        {
+          "v": [
+            "fullstack",
+            "frontend",
+            "backend",
+            "devops"
+          ],
+          "t": "Interfaces réactives en Vue.js et Nuxt.js sur une base PHP : composants réutilisables, optimisation Webpack, travail en équipe Agile."
+        },
+        {
+          "v": [
+            "fullstack",
+            "backend"
+          ],
+          "t": "Premiers pas en Node.js."
+        }
       ]
     },
     {
-      "role": "Développeur Web & Mobile — Stage",
+      "role": "Développeur Web & Mobile (stage)",
       "org": "Web Marina Agency",
       "period": "2020 – 2021",
       "note": "",
       "bullets": [
-        "Participation au développement d'applications mobiles iOS/Android avec Flutter.",
-        "Implémentation d'interfaces intuitives et intégration d'API pour une expérience utilisateur optimale."
+        {
+          "v": [
+            "fullstack",
+            "frontend",
+            "backend",
+            "devops"
+          ],
+          "t": "Participation au développement d'applications mobiles iOS et Android en Flutter."
+        },
+        {
+          "v": [
+            "fullstack",
+            "frontend",
+            "backend"
+          ],
+          "t": "Intégration d'interfaces et d'APIs pour une expérience utilisateur fluide."
+        }
       ]
     }
   ],
   "projects": [
     {
-      "id": "celtiis",
-      "hidden": true,
-      "company": "Celtiis (via KAMGOKO)",
-      "year": "2026",
-      "type": "Développement web — opérateur télécom"
-    },
-    {
-      "id": "mtn-sites",
-      "name": "Sites corporate MTN Bénin & MTN Congo",
-      "year": "2022 – 2025",
-      "role": "Développeur WordPress",
-      "impact": "Audience MTN : 1M+ abonnés",
-      "client": "MTN Group (via KAMGOKO)",
-      "desc": "Sites vitrines corporate pour deux opérateurs télécoms majeurs : construction de thèmes personnalisés, plugins sur mesure, gestion de contenus multilingue et optimisation des performances et du référencement.",
-      "stack": [
-        "WordPress",
-        "PHP",
-        "JavaScript",
-        "SASS"
-      ],
-      "links": [
-        {
-          "label": "mtn.bj",
-          "href": "https://www.mtn.bj/"
-        },
-        {
-          "label": "mtn.cg",
-          "href": "http://mtn.cg/"
-        }
-      ]
-    },
-    {
-      "id": "mymtn",
-      "name": "MyMTN Selfcare & MonRouteur",
-      "year": "2022 – 2025",
-      "role": "Développeur Frontend",
-      "impact": "1M+ abonnés MTN",
-      "client": "MTN Bénin (via KAMGOKO)",
-      "desc": "Application Selfcare abonnés (SPA) — consultation de forfaits, achats et gestion de compte — et page MonRouteur d'activation de forfaits/data en cas de solde ou de forfait épuisé. Intégration d'APIs RESTful, gestion d'état avancée et optimisation de l'expérience utilisateur.",
-      "stack": [
-        "Vue.js",
-        "Nuxt.js",
-        "REST API",
-        "SASS",
-        "Webpack"
-      ],
-      "links": [
-        {
-          "label": "my.mtn.bj",
-          "href": "https://my.mtn.bj/"
-        },
-        {
-          "label": "monrouteur.mtn.bj",
-          "href": "https://monrouteur.mtn.bj/forfaits/"
-        }
-      ]
-    },
-    {
-      "id": "vantia-beacon",
-      "name": "Beacon — Diffusion interne programmée (app desktop)",
-      "year": "2023",
-      "role": "Développeur Desktop (Electron)",
-      "client": "Client sous NDA",
-      "desc": "Application desktop multiplateforme (Electron) diffusant des messages internes programmés sur les postes des employés : composition et planification de publications (texte, vidéo, audio, message flash, bandeau défilant), affichage en fenêtres superposées always-on-top sans cadre (transparentes, mode kiosque bloquant Alt+F4, gestion multi-écrans), réception en temps réel via WebSocket (Socket.io) et report/rappel des publications persistés en base locale SQLite. Bridge IPC sécurisé (contextBridge + contextIsolation) entre le processus principal et le renderer, upload média multi-fichiers vers une API REST (multipart, auth Bearer), notifications sonores natives, et packaging/distribution via electron-builder.",
-      "stack": [
-        "Electron",
-        "electron-builder",
-        "Node.js",
-        "Vue.js",
-        "SQLite (sqlite3)",
-        "Socket.io",
-        "IPC · contextBridge",
-        "Axios / REST",
-        "Froala",
-        "Plyr"
-      ]
-    },
-    {
       "id": "emilia",
-      "name": "Emilia Cross — App de rencontre en visio",
-      "year": "2024 – 2025",
-      "role": "Full-stack (Flutter + NestJS) & temps réel",
+      "name": "Emilia Cross · App de rencontre en visio",
+      "year": "2024 – Présent",
+      "role": "Architecte & développeur full-stack (Flutter + NestJS)",
       "impact": "2 000+ utilisateurs en temps réel",
       "client": "France Assist",
-      "desc": "Application mobile (Flutter) + PWA où la relation se noue en visio facturée à la minute : streaming vidéo, KYC (Stripe Identity), paiements & reversements Stripe, découverte de partenaires et messagerie temps réel. Clients Flutter + backend NestJS multi-services (API + serveur WebSocket dédié), RBAC, 2FA et supervision. Système de parrainage (deep links natif & PWA) et back-office BI en Vue.js : KPIs par influenceur calculés en un seul query d'agrégats SQL (FILTER), endpoints gatés par permission et à projection sûre.",
+      "desc": "Application mobile (Flutter) + PWA où la relation se noue en visio facturée à la minute. Backend NestJS multi-services (API + serveur WebSocket dédié) : vidéo Agora, système de crédits, paiements et reversements Stripe, KYC (Stripe Identity), RBAC granulaire et 2FA. Parrainage par deep links (natif & PWA) et back-office BI : KPIs par influenceur calculés en une seule requête d'agrégats SQL. Notifications Firebase, pipeline média (FFmpeg/Sharp), supervision.",
       "stack": [
         "Flutter",
-        "Vue.js",
         "NestJS",
         "TypeScript",
         "PostgreSQL",
@@ -191,6 +274,7 @@
         "Agora RTC",
         "Stripe",
         "Firebase",
+        "Vue.js",
         "Docker",
         "GitLab CI/CD"
       ],
@@ -202,39 +286,110 @@
       ]
     },
     {
-      "id": "paulbot",
-      "name": "PaulBot — assistant IA du portfolio",
-      "year": "2025",
-      "role": "Full-stack & intégration IA",
-      "client": "Projet personnel",
-      "desc": "Assistant conversationnel intégré à mon portfolio, qui répond aux questions des visiteurs sur mon parcours. Backend NestJS dédié diffusant les tokens en streaming (SSE) depuis un LLM compatible OpenAI (Groq — Llama 3.3 70B), avec bascule à chaud vers un Ollama auto-hébergé sans changer le code. Stratégie de context-stuffing (tout le profil tient dans la fenêtre de contexte du modèle, donc pas de RAG nécessaire pour l'instant) sur une architecture prête pour le RAG. Des garde-fous au niveau du prompt le maintiennent sur le sujet et respectent les NDA, un système de marqueurs lui permet de naviguer sur le site, et les sessions en mémoire génèrent un PDF de la conversation envoyé par email à la fin de chaque échange.",
+      "id": "anafra",
+      "name": "ANAFRA · Création de sociétés aux États-Unis",
+      "year": "2026",
+      "role": "Architecte & développeur full-stack / DevOps (seul)",
+      "client": "France Assist",
+      "desc": "Plateforme pour les entrepreneurs internationaux qui créent et gèrent une société américaine (LLC / C-Corp) depuis l'étranger : questionnaire guidé, choix de l'État, KYC, dépôt, EIN, documents, abonnements et facturation récurrente. Microservices NestJS (auth, formation, paiements, notifications) reliés par NATS, Prisma/PostgreSQL, Stripe ; espace client et back-office Next.js ; infra Docker et Traefik, secrets SOPS, sauvegardes chiffrées, supervision Prometheus/Grafana/Loki.",
       "stack": [
         "NestJS",
-        "TypeScript",
-        "Groq / Llama 3.3",
-        "Ollama",
-        "Streaming SSE",
         "Next.js",
-        "Docker"
+        "TypeScript",
+        "Prisma",
+        "PostgreSQL",
+        "NATS",
+        "Redis",
+        "Stripe",
+        "Docker",
+        "Traefik",
+        "Prometheus",
+        "Grafana",
+        "GitLab CI/CD"
+      ],
+      "links": [
+        {
+          "label": "anafra-usa.com",
+          "href": "https://anafra-usa.com/"
+        }
       ]
     },
     {
-      "id": "portfolio",
-      "name": "Luap Dever — Portfolio interactif « PaulBrain OS »",
+      "id": "mtn",
+      "name": "Écosystème digital MTN Bénin",
+      "year": "2022 – 2026",
+      "role": "Développeur frontend & WordPress",
+      "impact": "Audience : 1M+ abonnés",
+      "client": "MTN Bénin (via KAMGOKO)",
+      "desc": "Selfcare MyMTN (SPA Vue.js : forfaits, achats, compte), portail SSO Y'ello Connect, page d'activation MonRouteur, marketplace Y'ello Market, site corporate mtn.bj et portail fournisseurs, ainsi que le site corporate de MTN Congo. Thèmes et plugins WordPress sur mesure, intégration d'APIs REST, gestion d'état, performance et SEO. mtn.bj et le portail fournisseurs, réalisés en 2022, ont été maintenus jusqu'au 25 octobre et au 30 novembre 2026.",
+      "stack": [
+        "Vue.js",
+        "Nuxt.js",
+        "WordPress",
+        "WooCommerce",
+        "PHP",
+        "REST API",
+        "SASS"
+      ],
+      "links": [
+        {
+          "label": "my.mtn.bj",
+          "href": "https://my.mtn.bj/"
+        },
+        {
+          "label": "mtn.bj",
+          "href": "https://www.mtn.bj/"
+        },
+        {
+          "label": "mtn.bj/fournisseurs",
+          "href": "https://mtn.bj/fournisseurs/"
+        }
+      ]
+    },
+    {
+      "id": "celtiis",
+      "name": "Celtiis Bénin (SBIN) · Sites publics",
+      "year": "2026",
+      "role": "Développement web",
+      "client": "Celtiis Bénin (via KAMGOKO)",
+      "desc": "Quatre sites publics de l'opérateur télécom Celtiis, marque de SBIN : site grand public, Celtiis Business, Club Presse et l'espace client Mon compte. L'architecture et le détail de mon rôle sont couverts par un accord de confidentialité (NDA).",
+      "stack": [],
+      "links": [
+        {
+          "label": "celtiis.bj",
+          "href": "https://www.celtiis.bj/"
+        },
+        {
+          "label": "business.celtiis.bj",
+          "href": "https://business.celtiis.bj/"
+        },
+        {
+          "label": "clubpresse.celtiis.bj",
+          "href": "https://clubpresse.celtiis.bj/"
+        },
+        {
+          "label": "moncompte.celtiis.bj",
+          "href": "https://moncompte.celtiis.bj/"
+        }
+      ]
+    },
+    {
+      "id": "paulbrain",
+      "name": "PaulBrain OS & PaulBot · Portfolio avec assistant IA",
       "year": "2025 – 2026",
-      "role": "Conception, design & développement full-stack",
+      "role": "Conception, développement full-stack & intégration IA",
       "client": "Projet personnel",
-      "desc": "Portfolio nouvelle génération à trois expériences au choix : une landing animée façon awwwards (GSAP/ScrollTrigger — préchargeur, scroll horizontal épinglé, typographie cinétique, marquees), un système d'exploitation dans le navigateur (« PaulBrain OS » — gestionnaire de fenêtres, barre des tâches, lanceur d'apps, sons d'interface synthétisés en Web Audio) et un mode terminal interactif. Intègre PaulBot, un assistant IA branché sur un LLM en streaming (SSE), avec dictée et synthèse vocale (Web Speech), un captcha open-source anti-spam (ALTCHA) et l'export PDF de conversation par email. Bilingue (FR/EN), accessible (ARIA, prefers-reduced-motion), responsive et optimisé SEO.",
+      "desc": "Portfolio à trois expériences : landing animée (GSAP/ScrollTrigger), système d'exploitation dans le navigateur (fenêtres, dossiers, terminal, sons Web Audio) et CV interactif. PaulBot, son assistant IA : backend NestJS auto-hébergé, réponses en streaming (SSE), RAG hybride (BM25 + embeddings multilingues) sur mes propres données, garde-fous anti-hallucination et anti-injection, bascule entre plusieurs fournisseurs LLM, captcha ALTCHA et export PDF des conversations. Bilingue, accessible et optimisé SEO.",
       "stack": [
         "Next.js",
         "React",
-        "GSAP / ScrollTrigger",
-        "Web Audio API",
-        "Web Speech API",
+        "GSAP",
         "NestJS",
+        "TypeScript",
+        "RAG",
         "LLM · SSE",
         "ALTCHA",
-        "CSS Modules"
+        "Docker"
       ],
       "links": [
         {
@@ -244,11 +399,54 @@
       ]
     },
     {
-      "id": "invoicepay",
-      "hidden": true,
-      "company": "CCIB — Chambre de Commerce et d'Industrie du Bénin",
-      "year": "2022 – 2023",
-      "type": "Développement backend — institution publique"
+      "id": "vantia-beacon",
+      "name": "Beacon · Diffusion interne programmée (app desktop)",
+      "year": "2023",
+      "role": "Développeur desktop (Electron)",
+      "client": "Client sous NDA",
+      "desc": "Application desktop multiplateforme qui diffuse des messages internes programmés sur les postes des employés : publications (texte, vidéo, audio, flash, bandeau défilant) affichées en fenêtres superposées always-on-top (mode kiosque, multi-écrans), reçues en temps réel par WebSocket, avec report et rappel persistés en SQLite local. Bridge IPC sécurisé (contextBridge), upload média vers une API REST, distribution via electron-builder.",
+      "stack": [
+        "Electron",
+        "Vue.js",
+        "Node.js",
+        "SQLite",
+        "Socket.io",
+        "electron-builder"
+      ]
+    }
+  ],
+  "others": [
+    {
+      "label": "Anaya Live Agency",
+      "href": "https://anayaliveagency.com/"
+    },
+    {
+      "label": "OMNIQA",
+      "href": "https://www.omniqa.io/"
+    },
+    {
+      "label": "SmartClass",
+      "href": "https://smartclass.one/"
+    },
+    {
+      "label": "Moov Africa Togo",
+      "href": "https://moov-africa.tg/"
+    },
+    {
+      "label": "WAPIFY",
+      "href": "https://wapify.co/"
+    },
+    {
+      "label": "NinjaLinking",
+      "href": "https://app.ninjalinking.fr"
+    },
+    {
+      "label": "Miroiterie du Ternois",
+      "href": "https://www.mdtfermetures.com"
+    },
+    {
+      "label": "Sevexchange",
+      "href": "https://sevexchange.com"
     }
   ],
   "skills": [
@@ -354,7 +552,7 @@
   "certificates": [
     "Official Vue.js Certification Program",
     "Tosa WordPress Certification",
-    "Coursera — Python Coding"
+    "Coursera : Python Coding"
   ],
   "languages": [
     {

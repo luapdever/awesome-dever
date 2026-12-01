@@ -21,9 +21,12 @@ const bar = (lvl) => {
 };
 
 const PUBLIC_PROJECTS = [
-  { name: "Emilia Cross", cat: "Flutter app + PWA · per-minute video", year: "2024–2025", url: "https://emiliacross.com/" },
+  { name: "Emilia Cross", cat: "Flutter app + PWA · per-minute video", year: "2024–2026", url: "https://emiliacross.com/" },
+  { name: "ANAFRA", cat: "U.S. company formation", year: "2026", url: "https://anafra-usa.com/" },
+  { name: "Anaya Live Agency", cat: "TikTok LIVE agency website", year: "2026", url: "https://anayaliveagency.com/" },
   { name: "MyMTN Selfcare", cat: "Telecom · Selfcare", year: "2024", url: "https://my.mtn.bj/" },
-  { name: "MTN Bénin", cat: "Telecom · Corporate", year: "2022–2025", url: "https://www.mtn.bj/" },
+  { name: "MTN Bénin", cat: "Telecom · Corporate", year: "2022 · maintained until 2026-10-25", url: "https://www.mtn.bj/" },
+  { name: "MTN Bénin · Suppliers portal", cat: "Telecom · Supplier portal", year: "2022 · maintained until 2026-11-30", url: "https://mtn.bj/fournisseurs/" },
   { name: "WAPIFY", cat: "WhatsApp AI marketing", year: "2023–2024", url: "https://wapify.co/" },
   { name: "NinjaLinking", cat: "SEO backlinks", year: "2024", url: "https://app.ninjalinking.fr" },
   { name: "Miroiterie du Ternois", cat: "Field management", year: "2025", url: "https://app-mdt.fr" },
@@ -52,7 +55,7 @@ export function buildCommands() {
       const cmd = C[target];
       return (
         <div>
-          <p><b className="or">{cmd.name}</b> — {cmd.desc}</p>
+          <p><b className="or">{cmd.name}</b>: {cmd.desc}</p>
           <p>usage: <b>{cmd.usage}</b>{cmd.aliases.length ? `   ·   aliases: ${cmd.aliases.join(", ")}` : ""}</p>
         </div>
       );
@@ -60,10 +63,10 @@ export function buildCommands() {
     const unique = Object.values(C).filter((c, i, arr) => arr.findIndex((x) => x.name === c.name) === i);
     return (
       <div>
-        <p>Available commands — type <b className="or">help &lt;command&gt;</b> for details:</p>
+        <p>Available commands. Type <b className="or">help &lt;command&gt;</b> for details:</p>
         <ul>
           {unique.map((c) => (
-            <li key={c.name}><b className="or">{c.name}</b> — {c.desc}</li>
+            <li key={c.name}><b className="or">{c.name}</b>: {c.desc}</li>
           ))}
         </ul>
         <p style={{ opacity: 0.6 }}>Tips: use options like <b>-v</b> (verbose) or <b>--all</b>. Arrow ↑/↓ recalls history.</p>
@@ -75,13 +78,13 @@ export function buildCommands() {
     <p>
       I'm <b className="or">Paul Mèdédji ZANNOU</b> (aka <b>Luap Dever</b>), a{" "}
       <b>full-stack software engineer</b> from Cotonou, Benin. 5+ years building web, mobile
-      and real-time apps — from distributed backends (NestJS, Node.js) to reactive UIs
+      and real-time apps, from distributed backends (NestJS, Node.js) to reactive UIs
       (Vue.js, Flutter), shipped with Docker & CI/CD. I also love 3D, design and music.
     </p>
   ));
 
   def("whoami", "Print identity.", "whoami", () => (
-    <p><b className="or">paul</b> — Full-Stack Software Engineer · Web · Mobile · Real-Time</p>
+    <p><b className="or">paul</b>: Full-Stack Software Engineer · Web · Mobile · Real-Time</p>
   ));
 
   def("skills", "List technical skills. -v for levels.", "skills [-v]", (ctx) => {
@@ -135,7 +138,7 @@ export function buildCommands() {
         <ul>
           {list.map((p, i) => (
             <li key={i}>
-              <b className="or">{p.name}</b> — {p.cat} <span style={{ opacity: 0.6 }}>({p.year})</span>{" "}
+              <b className="or">{p.name}</b> · {p.cat} <span style={{ opacity: 0.6 }}>({p.year})</span>{" "}
               <a href={p.url} target="_blank" rel="noreferrer"><b>↗</b></a>
             </li>
           ))}
@@ -151,7 +154,7 @@ export function buildCommands() {
       <ul>
         {vaultProjects.map((p) => (
           <li key={p.id}>
-            <b className="or">{p.name}</b> — {p.hidden ? <span style={{ opacity: 0.6 }}>[{p.status}] details under NDA</span> : `${en(p.tag)} · ${p.year}`}
+            <b className="or">{p.name}</b> · {p.hidden ? <span style={{ opacity: 0.6 }}>[{p.status}] details under NDA</span> : `${en(p.tag)} · ${p.year}`}
           </li>
         ))}
       </ul>
@@ -162,9 +165,9 @@ export function buildCommands() {
     <div>
       <p>Education:</p>
       <ul>
-        <li><b className="or">BSc · Internet & Multimedia</b> — IFRI/UAC (2018–2021)</li>
-        <li><b className="or">High School Diploma (Science)</b> — CEG 1 Tchaourou (2017–2018)</li>
-        <li><b className="or">Self-taught</b> — creative, full-stack & mobile development</li>
+        <li><b className="or">BSc · Internet & Multimedia</b>, IFRI/UAC (2018–2021)</li>
+        <li><b className="or">High School Diploma (Science)</b>, CEG 1 Tchaourou (2017–2018)</li>
+        <li><b className="or">Self-taught</b>: creative, full-stack & mobile development</li>
       </ul>
     </div>
   ), ["edu"]);
@@ -173,9 +176,9 @@ export function buildCommands() {
     <div>
       <p>Languages:</p>
       <ul>
-        <li>French — <b className="or">Native</b></li>
-        <li>English — <b className="or">Intermediate</b></li>
-        <li>Fon — <b className="or">Native</b></li>
+        <li>French: <b className="or">Native</b></li>
+        <li>English: <b className="or">Intermediate</b></li>
+        <li>Fon: <b className="or">Native</b></li>
       </ul>
     </div>
   ), ["langs"]);
@@ -193,7 +196,7 @@ export function buildCommands() {
 
   def("open", "Open an app window.", "open <app>", (ctx) => {
     const id = ctx.args[0];
-    if (!id) return <p>usage: <b>open &lt;app&gt;</b> — try: {OPENABLE.join(", ")}</p>;
+    if (!id) return <p>usage: <b>open &lt;app&gt;</b>. Try: {OPENABLE.join(", ")}</p>;
     const match = OPENABLE.find((x) => x.toLowerCase() === id.toLowerCase());
     if (!match) return <p>{">>>"} unknown app "<b>{id}</b>". Try: {OPENABLE.join(", ")}</p>;
     if (typeof window !== "undefined" && window.__osOpen) window.__osOpen(match);

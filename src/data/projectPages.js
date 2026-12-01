@@ -17,6 +17,7 @@ export function publicProjects(lang) {
       description: tx(detail?.desc, lang) || emilia?.desc || tx(card.tag, lang),
       role: tx(detail?.role, lang) || emilia?.role || null,
       year: detail?.year || emilia?.year || null,
+      support: tx(detail?.support, lang) || null,
       stack: detail?.stack || emilia?.stack || [],
       article: emilia ? "/blog/emilia-cross-visio-facturee-a-la-minute" : null,
       publicDetection: route.slug === "celtiis",

@@ -11,13 +11,13 @@ import { OS } from '../../src/rawDatas/os'
    canonical de l'anglaise. */
 const META = {
   fr: {
-    title: `${OS.name} — Le portfolio interactif de Paul Mèdédji ZANNOU (Luap Dever)`,
+    title: `${OS.name} | Le portfolio interactif de Paul Mèdédji ZANNOU (Luap Dever)`,
     description:
       "Le portfolio de Paul Mèdédji ZANNOU en version « système d'exploitation » : ouvrez les fenêtres, lancez le terminal, explorez ses projets, compétences, parcours, son CV et le coffre des prestations d'entreprise.",
     small: "Cette page se vit mieux sur grand écran.",
   },
   en: {
-    title: `${OS.name} — Paul Mèdédji ZANNOU's interactive portfolio (Luap Dever)`,
+    title: `${OS.name} | Paul Mèdédji ZANNOU's interactive portfolio (Luap Dever)`,
     description:
       "Paul Mèdédji ZANNOU's portfolio as an operating system: open the windows, launch the terminal, explore his projects, skills, career, resume and the vault of enterprise services.",
     small: "The best feeling of this page is on big screen.",

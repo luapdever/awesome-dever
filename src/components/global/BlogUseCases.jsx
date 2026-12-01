@@ -10,8 +10,8 @@ import styles from "../../../styles/specific/blog/blogUseCases.module.css";
    ============================================================ */
 
 const T = {
-  fr: { heading: "Cas d'usage — essaie les prompts", copy: "Copier le prompt", copied: "Copié", copyQ: "Copier", edit: "Éditable — ajuste puis copie", you: "Toi", bot: "PaulBot" },
-  en: { heading: "Use cases — try the prompts", copy: "Copy prompt", copied: "Copied", copyQ: "Copy", edit: "Editable — tweak then copy", you: "You", bot: "PaulBot" },
+  fr: { heading: "Cas d'usage : essaie les prompts", copy: "Copier le prompt", copied: "Copié", copyQ: "Copier", edit: "Éditable : ajuste puis copie", you: "Toi", bot: "PaulBot" },
+  en: { heading: "Use cases: try the prompts", copy: "Copy prompt", copied: "Copied", copyQ: "Copy", edit: "Editable: tweak then copy", you: "You", bot: "PaulBot" },
 };
 
 function copyText(text) {

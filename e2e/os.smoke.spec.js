@@ -16,7 +16,7 @@ test.describe("PaulBrain OS — smoke", () => {
     await page.getByText("Beacon", { exact: true }).first().dblclick();
     // La carte AppDetail affiche la catégorie Electron.
     await expect(
-      page.getByText(/Electron — internal broadcast|Electron — diffusion interne/i)
+      page.getByText(/Electron · internal broadcast|Electron · diffusion interne/i)
     ).toBeVisible();
   });
 

@@ -1,12 +1,12 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
   <channel>
-    <title>Le blog — Paul Mèdédji Zannou (Luap Dever)</title>
+    <title>Le blog | Paul Mèdédji Zannou (Luap Dever)</title>
     <link>https://paulzannou.com/blog</link>
     <atom:link href="https://paulzannou.com/feed.xml" rel="self" type="application/rss+xml" />
-    <description>Billets tech, culture dev, un peu d'IA — et quelques carnets de voyage.</description>
+    <description>Billets tech, culture dev, un peu d'IA, et quelques carnets de voyage.</description>
     <language>fr</language>
-    <lastBuildDate>Mon, 12 Oct 2026 15:23:06 GMT</lastBuildDate>
+    <lastBuildDate>Tue, 01 Dec 2026 09:59:18 GMT</lastBuildDate>
     <item>
       <title>Construire un assistant qui n'a pas le droit de se tromper</title>
       <link>https://paulzannou.com/blog/architecture-assistant-qui-na-pas-le-droit-de-se-tromper</link>
@@ -37,7 +37,7 @@
       <guid isPermaLink="true">https://paulzannou.com/blog/emilia-cross-visio-facturee-a-la-minute</guid>
       <pubDate>Sat, 18 Jul 2026 09:00:00 GMT</pubDate>
       <category>Projet</category>
-      <description>Étude de cas — une app de rencontre (Flutter + PWA) où la relation se noue en visio, facturée à la minute en temps réel. Architecture, décisions, et le problème le plus dur.</description>
+      <description>Étude de cas : une app de rencontre (Flutter + PWA) où la relation se noue en visio, facturée à la minute en temps réel. Architecture, décisions, et le problème le plus dur.</description>
     </item>
     <item>
       <title>Ce portfolio, et tout ce qu'il contient</title>
@@ -45,7 +45,7 @@
       <guid isPermaLink="true">https://paulzannou.com/blog/ce-portfolio-nouvelle-generation</guid>
       <pubDate>Fri, 17 Jul 2026 09:00:00 GMT</pubDate>
       <category>Projet</category>
-      <description>Pas une page : une expérience. Plusieurs façons de me découvrir — une landing animée, un OS dans le navigateur, un assistant IA, un livre, un terminal, un CV interactif. Visite guidée.</description>
+      <description>Pas une page : une expérience. Plusieurs façons de me découvrir : une landing animée, un OS dans le navigateur, un assistant IA, un livre, un terminal, un CV interactif. Visite guidée.</description>
     </item>
     <item>
       <title>124 étages gravis, et le sommet encore loin</title>
@@ -53,10 +53,10 @@
       <guid isPermaLink="true">https://paulzannou.com/blog/124-etages-burj-khalifa</guid>
       <pubDate>Sun, 20 Jul 2025 09:00:00 GMT</pubDate>
       <category>Voyage</category>
-      <description>Au 124e étage du Burj Khalifa, t-shirt corporate sur le dos, à scruter les étages interdits d'accès — une jolie métaphore de la vie professionnelle.</description>
+      <description>Au 124e étage du Burj Khalifa, t-shirt corporate sur le dos, à scruter les étages interdits d'accès, une jolie métaphore de la vie professionnelle.</description>
     </item>
     <item>
-      <title>Artiste ou développeur ? Les deux — il faut bien manger ET rêver</title>
+      <title>Artiste ou développeur ? Les deux : il faut bien manger ET rêver</title>
       <link>https://paulzannou.com/blog/artiste-ou-developpeur</link>
       <guid isPermaLink="true">https://paulzannou.com/blog/artiste-ou-developpeur</guid>
       <pubDate>Fri, 28 Mar 2025 09:00:00 GMT</pubDate>
@@ -101,7 +101,7 @@
       <guid isPermaLink="true">https://paulzannou.com/blog/pourquoi-les-developpeurs-ont-froid</guid>
       <pubDate>Sat, 25 May 2024 09:00:00 GMT</pubDate>
       <category>Dev</category>
-      <description>Parce qu'ils passent la journée devant les fenêtres. Non, pas celles du bureau — celles du navigateur.</description>
+      <description>Parce qu'ils passent la journée devant les fenêtres. Non, pas celles du bureau : celles du navigateur.</description>
     </item>
     <item>
       <title>Les femmes développeuses sont comme des fonctions JavaScript</title>
@@ -109,10 +109,10 @@
       <guid isPermaLink="true">https://paulzannou.com/blog/femmes-developpeuses-fonctions-js</guid>
       <pubDate>Fri, 08 Mar 2024 09:00:00 GMT</pubDate>
       <category>Dev</category>
-      <description>Réutilisables, modulables, indispensables — et capables de transformer le chaos en ordre en une seule ligne de code.</description>
+      <description>Réutilisables, modulables, indispensables, et capables de transformer le chaos en ordre en une seule ligne de code.</description>
     </item>
     <item>
-      <title>Portfolio comme un OS #3 — le système de fenêtres</title>
+      <title>Portfolio comme un OS #3 : le système de fenêtres</title>
       <link>https://paulzannou.com/blog/portfolio-comme-un-os-3-systeme-fenetres</link>
       <guid isPermaLink="true">https://paulzannou.com/blog/portfolio-comme-un-os-3-systeme-fenetres</guid>
       <pubDate>Sat, 17 Dec 2022 09:00:00 GMT</pubDate>
@@ -120,7 +120,7 @@
       <description>Les petites fenêtres qui s'ouvrent quand on clique sur une icône : état des fenêtres ouvertes, z-index du premier plan, et un hook React maison pour tout orchestrer.</description>
     </item>
     <item>
-      <title>Portfolio comme un OS #2 — les icônes du bureau</title>
+      <title>Portfolio comme un OS #2 : les icônes du bureau</title>
       <link>https://paulzannou.com/blog/portfolio-comme-un-os-2-icones-bureau</link>
       <guid isPermaLink="true">https://paulzannou.com/blog/portfolio-comme-un-os-2-icones-bureau</guid>
       <pubDate>Sun, 04 Dec 2022 09:00:00 GMT</pubDate>
@@ -128,7 +128,7 @@
       <description>Chaque icône du bureau ouvre une fenêtre : site intégré, terminal, contact, App Store… Tout part d'un simple tableau d'objets JSON.</description>
     </item>
     <item>
-      <title>Portfolio comme un OS #1 — la genèse</title>
+      <title>Portfolio comme un OS #1 : la genèse</title>
       <link>https://paulzannou.com/blog/portfolio-comme-un-os-1-generalite</link>
       <guid isPermaLink="true">https://paulzannou.com/blog/portfolio-comme-un-os-1-generalite</guid>
       <pubDate>Sat, 26 Nov 2022 09:00:00 GMT</pubDate>

@@ -18,8 +18,8 @@ export const txArr = (arr, lang) => (Array.isArray(arr) ? arr.map((x) => tx(x, l
 
 // Libellés d'affichage des statuts (la clé technique reste en anglais pour le style).
 export const STATUS_LABEL = {
-  en: { Live: "Live", Demo: "Demo", Training: "Training", Enterprise: "Enterprise", Government: "Government", Confidential: "Confidential" },
-  fr: { Live: "En ligne", Demo: "Démo", Training: "Formation", Enterprise: "Entreprise", Government: "Public", Confidential: "Confidentiel" },
+  en: { Live: "Live", Demo: "Demo", Training: "Training", Enterprise: "Enterprise", Government: "Government", Confidential: "Confidential", Ended: "Maintenance ended" },
+  fr: { Live: "En ligne", Demo: "Démo", Training: "Formation", Enterprise: "Entreprise", Government: "Public", Confidential: "Confidentiel", Ended: "Plus maintenu" },
 };
 
 // Libellés des catégories de compétences.
@@ -57,18 +57,18 @@ export const STR = {
       "This is my mind, booted as an operating system. Double-click any icon to explore, or jump straight in below. Confidential and enterprise work lives in Enterprise, and same-company apps are tucked into folders, just like on a phone.",
     wViewBlog: "View my blog",
     // Skills
-    skTitle: "Skills", skSub: "What runs on this machine — technical stack & signature concepts", skConcepts: "Signature concepts",
+    skTitle: "Skills", skSub: "What runs on this machine: technical stack & signature concepts", skConcepts: "Signature concepts",
     // Career
-    caTitle: "Career", caSub: "System uptime — 5+ years of professional experience", caNow: "Now",
+    caTitle: "Career", caSub: "System uptime: 5+ years of professional experience", caNow: "Now",
     // Enterprise / Vault
-    enTitle: "Enterprise Work", enSub: "Private & enterprise projects — not publicly browsable",
+    enTitle: "Enterprise Work", enSub: "Private & enterprise projects, not publicly browsable",
     enNote: "These applications are confidential or restricted under enterprise agreements. Descriptions are shared with permission.",
     enConfidential: "Confidential", enHiddenSub: "Details are hidden under a non-disclosure agreement.",
     // AppDetail
     adOpen: "Open live app in a new tab",
-    adCsp: "For security reasons this app blocks embedding — open it in a new tab for the full, interactive experience.",
+    adCsp: "For security reasons this app blocks embedding. Open it in a new tab for the full, interactive experience.",
     adHighlights: "Highlights",
-    lblRole: "Role", lblClient: "Client", lblTeam: "Team", lblYear: "Year",
+    lblRole: "Role", lblClient: "Client", lblTeam: "Team", lblYear: "Year", lblSupport: "Maintenance",
     lblStack: "Stack", lblMadeWith: "Made with", lblCollab: "Collaborators",
     lblCreated: "Created at", lblAdded: "Added at", lblOther: "Other info",
     propsInfo: "Details of the selected app.",
@@ -99,7 +99,7 @@ export const STR = {
     cReach: "Or reach me directly",
     cName: "Full name", cEmail: "Email", cMsg: "Message",
     cNamePh: "Your name", cEmailPh: "you@email.com", cMsgPh: "Tell me about your project…",
-    cSend: "Send message", cSending: "Sending…", cSentBadge: "Message sent — thanks!",
+    cSend: "Send message", cSending: "Sending…", cSentBadge: "Message sent, thanks!",
     // App Store
     asSub: "Mobile apps crafted with Flutter & Dart",
     asGet: "Get", asSoon: "Coming soon", asDownloads: "downloads", asBy: "by", asPrivate: "Private · NDA",
@@ -119,15 +119,15 @@ export const STR = {
     wIntro:
       "Ceci est mon esprit, démarré comme un système d'exploitation. Double-cliquez sur une icône pour explorer, ou lancez-vous ci-dessous. Les projets confidentiels et d'entreprise sont dans Entreprise, et les apps d'une même société sont rangées dans des dossiers, comme sur un téléphone.",
     wViewBlog: "Voir mon blog",
-    skTitle: "Compétences", skSub: "Ce qui tourne sur cette machine — stack technique & concepts signatures", skConcepts: "Concepts clés",
-    caTitle: "Parcours", caSub: "Uptime du système — plus de 5 ans d'expérience", caNow: "Actuel",
-    enTitle: "Projets d'entreprise", enSub: "Projets privés & entreprise — non consultables publiquement",
+    skTitle: "Compétences", skSub: "Ce qui tourne sur cette machine : stack technique & concepts signatures", skConcepts: "Concepts clés",
+    caTitle: "Parcours", caSub: "Uptime du système : plus de 5 ans d'expérience", caNow: "Actuel",
+    enTitle: "Projets d'entreprise", enSub: "Projets privés & entreprise, non consultables publiquement",
     enNote: "Ces applications sont confidentielles ou restreintes sous accord d'entreprise. Les descriptions sont partagées avec autorisation.",
     enConfidential: "Confidentiel", enHiddenSub: "Détails masqués sous accord de non-divulgation.",
     adOpen: "Ouvrir l'application dans un nouvel onglet",
-    adCsp: "Pour des raisons de sécurité, cette app bloque l'intégration — ouvrez-la dans un nouvel onglet pour l'expérience complète.",
+    adCsp: "Pour des raisons de sécurité, cette app bloque l'intégration. Ouvrez-la dans un nouvel onglet pour l'expérience complète.",
     adHighlights: "Points clés",
-    lblRole: "Rôle", lblClient: "Client", lblTeam: "Équipe", lblYear: "Année",
+    lblRole: "Rôle", lblClient: "Client", lblTeam: "Équipe", lblYear: "Année", lblSupport: "Maintenance",
     lblStack: "Stack", lblMadeWith: "Réalisé avec", lblCollab: "Collaborateurs",
     lblCreated: "Créé le", lblAdded: "Ajouté le", lblOther: "Autres infos",
     propsInfo: "Détails de l'application sélectionnée.",
@@ -155,7 +155,7 @@ export const STR = {
     cReach: "Ou joignez-moi directement",
     cName: "Nom complet", cEmail: "E-mail", cMsg: "Message",
     cNamePh: "Votre nom", cEmailPh: "vous@email.com", cMsgPh: "Parlez-moi de votre projet…",
-    cSend: "Envoyer le message", cSending: "Envoi…", cSentBadge: "Message envoyé — merci !",
+    cSend: "Envoyer le message", cSending: "Envoi…", cSentBadge: "Message envoyé, merci !",
     asSub: "Applications mobiles conçues avec Flutter & Dart",
     asGet: "Obtenir", asSoon: "Bientôt", asDownloads: "téléch.", asBy: "par", asPrivate: "Confidentiel · NDA",
   },
